@@ -1,0 +1,343 @@
+
+{
+  "common": {
+    "search": "Tafuta...",
+    "searchBy": "Tafuta kwa {{field}}...",
+    "save": "Hifadhi",
+    "cancel": "Ghairi",
+    "edit": "Hariri",
+    "delete": "Futa",
+    "back": "Rudi",
+    "next": "Inayofuata",
+    "submit": "Wasilisha",
+    "close": "Funga",
+    "actions": "Vitendo",
+    "status": "Hali",
+    "details": "Maelezo",
+    "all": "Zote",
+    "active": "Inayotumika",
+    "inactive": "Isiyotumika",
+    "pending": "Inasubiri",
+    "selectOption": "Chagua chaguo...",
+    "noItemsFound": "Hakuna vipengee vilivyopatikana.",
+    "loading": "Inapakia...",
+    "thinking": "Inafikiri...",
+    "generating": "Inatengeneza...",
+    "viewDetails": "Tazama Maelezo",
+    "noAction": "Hakuna vitendo vinavyopatikana",
+    "deleteConfirm": "Una uhakika unataka kufuta hii? Kitendo hiki hakiwezi kutenduliwa.",
+    "justNow": "Sasa hivi",
+    "print": "Chapisha",
+    "share": "Shiriki",
+    "startOver": "Anza Upya",
+    "inStock": "katika hisa",
+    "units": "vipande",
+    "idLabel": "ID:",
+    "todayAt": "Leo, {{time}}",
+    "yesterdayAt": "Jana, {{time}}"
+  },
+  "nav": {
+    "mainMenu": "Menyu Kuu",
+    "menu": "Menyu",
+    "Dashboard": "Dashibodi",
+    "User Onboarding": "Uandikishaji Mtumiaji",
+    "Chat": "Soga",
+    "Profile": "Wasifu",
+    "Document Wizard": "Mchawi wa Hati",
+    "Request Finance": "Omba Fedha",
+    "Marketplace": "Soko",
+    "Training": "Mafunzo",
+    "Wallet": "Pochi",
+    "Product Management": "Usimamizi wa Bidhaa",
+    "Order Management": "Usimamizi wa Agizo",
+    "AI Product Recommendation": "Ugunduzi wa Bidhaa na AI",
+    "Supplier Management": "Usimamizi wa Wauzaji",
+    "Order Placement": "Weka Agizo",
+    "Quality Control": "Udhibiti Ubora",
+    "Request Inspection": "Omba Ukaguzi",
+    "Contract Management": "Usimamizi wa Mikataba",
+    "Shipment Management": "Usimamizi wa Usafirishaji",
+    "Route Planning": "Upangaji Njia",
+    "Fleet Management": "Usimamizi wa Meli",
+    "Logistics Documentation": "Hati za Vifaa",
+    "Communication": "Mawasiliano",
+    "Pricing & Quotes": "Bei na Nukuu",
+    "Insurance Management": "Usimamizi wa Bima",
+    "Customs Clearance": "Idhini ya Forodha",
+    "Client Management": "Usimamizi wa Mteja",
+    "Commission Tracking": "Ufuatiliaji wa Tume",
+    "Training Access": "Upatikanaji wa Mafunzo",
+    "Local Support": "Usaidizi wa Karibu",
+    "Market Development": "Uendelezaji wa Soko",
+    "Basic Analytics": "Takwimu za Msingi",
+    "User Management": "Usimamizi wa Watumiaji",
+    "Role Management": "Usimamizi wa Majukumu",
+    "System Configuration": "Usanidi wa Mfumo",
+    "Content Moderation": "Udhibiti wa Maudhui",
+    "Dispute Resolution": "Utatuzi wa Mizozo",
+    "Financial Oversight": "Usimamizi wa Kifedha",
+    "Analytics Access": "Upatikanaji wa Takwimu",
+    "Security Management": "Usimamizi wa Usalama",
+    "Compliance Monitoring": "Ufuatiliaji wa Uzingatiaji",
+    "System Maintenance": "Matengenezo ya Mfumo",
+    "Exporter": "Muuzaji Nje",
+    "Buyer": "Mnunuzi",
+    "Logistics": "Vifaa",
+    "Agent": "Wakala",
+    "Admin": "Msimamizi"
+  },
+  "header": {
+    "searchPlaceholder": "Tafuta bidhaa, maagizo, watumiaji...",
+    "role": "Wajibu",
+    "logout": "Toka",
+    "languages": {
+        "en": "Kiingereza",
+        "fr": "Kifaransa",
+        "sw": "Kiswahili",
+        "ar": "Kiarabu",
+        "pt": "Kireno",
+        "ha": "K Hausa",
+        "yo": "Kiyoruba",
+        "ig": "Kiigbo"
+    }
+  },
+  "notifications": {
+    "title": "Arifa",
+    "markAllRead": "Weka alama zote kama zimesomwa",
+    "noNotifications": "Huna arifa mpya.",
+    "viewAll": "Tazama arifa zote",
+     "dynamic": {
+      "newOffer": {
+        "title": "Ofa Mpya kutoka Amina Imports",
+        "description": "Umepokea ofa mpya kwa 'Korosho za Kikaboni'."
+      },
+      "shipmentDelayed": {
+        "title": "Usafirishaji Umechelewa",
+        "description": "Usafirishaji SHP-AB12 umechelewa. ETA mpya: 2024-06-28."
+      },
+      "fundsInEscrow": {
+        "title": "Fedha Zipo Kwenye Escrow",
+        "description": "Mnunuzi ameweka fedha kwenye escrow kwa ajili ya agizo TRD-2024-003."
+      },
+      "disputeOpened": {
+        "title": "Mzozo Umefunguliwa",
+        "description": "Mzozo umefunguliwa kwa ajili ya agizo TRD-2024-002."
+      }
+    }
+  },
+  "search": {
+    "resultsFor": "Matokeo ya \"{{query}}\"",
+    "noResults": "Hakuna matokeo yaliyopatikana",
+    "categories": {
+        "products": "Bidhaa",
+        "orders": "Maagizo",
+        "users": "Watumiaji",
+        "shipments": "Usafirishaji"
+    }
+  },
+  "login": {
+    "welcome": "Karibu kwenye Jukwaa la DTFS",
+    "selectRole": "Chagua jukumu la kuingia na kuchunguza jukwaa",
+    "loginAs": "Ingia kama"
+  },
+  "dashboard": {
+    "welcome": "Karibu tena, {{name}}!",
+    "loggedInAs": "Umeingia sasa kama:",
+    "quickActions": "Vitendo vya Haraka"
+  },
+  "aiAssistant": {
+    "title": "Karibu DTFS!",
+    "subtitle": "Mimi ni Ava, msaidizi wako wa AI.",
+    "placeholder": "Niulize kuhusu fedha za biashara...",
+    "quickActionsTitle": "Vitendo vya haraka",
+    "sources": "Vyanzo",
+    "quickActions": [
+      "Ninawezaje kuomba fedha za biashara?",
+      "Eleza mfumo wa malipo wa PAPSS",
+      "Msaada wa kusanidi pochi",
+      "Je, ni ushuru gani wa hivi karibuni wa usafirishaji katika Afrika Magharibi?",
+      "Jinsi ya kuthibitisha biashara yangu?",
+      "Ungana na wanunuzi"
+    ],
+    "errorMessage": "Samahani, ninapata shida kuunganisha sasa hivi. Tafadhali jaribu tena baadaye."
+  },
+  "chat": {
+    "title": "Ujumbe",
+    "placeholder": "Andika ujumbe wako...",
+    "offline": "Nje ya mtandao",
+    "online": "Mtandaoni",
+    "selectConversation": "Chagua mazungumzo ili kuanza kupiga soga",
+    "errorMessage": "Samahani, siwezi kujibu kwa sasa.",
+    "generatingSuggestions": "Inatengeneza mapendekezo...",
+    "suggestions": "Mapendekezo"
+  },
+  "profile": {
+    "title": "Wasifu Wangu",
+    "role": "Jukumu:",
+    "badgesTitle": "Beji Zangu za Biashara",
+    "badgesDescription": "Hizi ni cheti na mafanikio yako uliyoyapata kwenye jukwaa la DTFS.",
+    "badges": {
+      "certified": "Tayari kwa Usafirishaji Nje",
+      "financeApproved": "Fedha Zilizoidhinishwa",
+      "crossBorder": "Muuzaji wa Kimataifa",
+      "compliant": "Inayofuata AfCFTA",
+      "topSeller": "Muuzaji Bora",
+      "verified": "Imethibitishwa na Jukwaa"
+    },
+    "noBadges": "Bado hujapata beji yoyote. Endelea kufanya biashara ili kufungua mafanikio!",
+    "summaryTitle": "Muhtasari wa Wasifu wa AI",
+    "summaryDescription": "Tengeneza muhtasari wa kitaalamu wa wasifu wako na mafanikio.",
+    "generateSummary": "Tengeneza Muhtasari",
+    "summaryError": "Samahani, sikuweza kutengeneza muhtasari sasa hivi. Tafadhali jaribu tena baadaye."
+  },
+  "maintenance": {
+    "title": "Inafanyiwa Matengenezo",
+    "description": "Jukwaa linafanyiwa matengenezo yaliyopangwa kwa sasa. Tunaomba radhi kwa usumbufu wowote na tutarejea hewani hivi karibuni."
+  },
+  "docWizard": {
+    "pageTitle": "Tengeneza Hati za Biashara",
+    "pageDescription": "Tengeneza hati za biashara za kitaalamu haraka na mchawi wetu mwenye akili",
+    "wizardTitle": "Mchawi wa Hati",
+    "chooseTemplate": "Chagua Kiolezo cha Hati",
+    "fillInfo": "Jaza Habari",
+    "reviewAndGenerate": "Pitia na Tengeneza",
+    "changeTemplate": "Badilisha Kiolezo",
+    "popularity": "Umaarufu",
+    "generateButton": "Tengeneza Hati",
+    "templates": {
+      "invoice": { "title": "Ankara", "description": "Tengeneza ankara ya kitaalamu kwa mauzo yako, kulingana na kiolezo cha kawaida." },
+      "commercial-invoice": { "title": "Ankara ya Kibiashara", "description": "Unda ankara za kitaalamu kwa shughuli za biashara za kimataifa" },
+      "letter-of-credit": { "title": "Maombi ya Hati ya Malipo", "description": "Omba hati ya malipo kwa malipo salama ya kimataifa" },
+      "packing-list": { "title": "Orodha ya Ufungashaji", "description": "Tengeneza orodha ya kina ya ufungashaji kwa hati za usafirishaji" },
+      "export-license": { "title": "Maombi ya Leseni ya Usafirishaji Nje", "description": "Omba leseni ya usafirishaji nje kwa bidhaa zinazodhibitiwa" },
+      "trade-contract": { "title": "Mkataba wa Biashara", "description": "Unda mikataba kamili ya biashara kati ya pande zote" }
+    },
+    "sections": {
+      "company": "Kampuni", "invoiceInfo": "Taarifa ya Ankara", "billTo": "Lipa Kwa", "shipTo": "Safirisha Kwa", "details": "Maelezo",
+      "summary": "Muhtasari", "footer": "Sehemu ya Chini", "shipperExporter": "Msafirishaji/Muuzaji Nje", "consignee": "Mpokeaji",
+      "shippingInfo": "Taarifa ya Usafirishaji", "productDetails": "Maelezo ya Bidhaa", "declaration": "Tamko", "applicant": "Mwombaji",
+      "beneficiary": "Mpokeaji", "issuingBank": "Benki Inayotoa", "advisingBank": "Benki Mshauri",
+      "creditDetails": "Maelezo ya Mkopo", "documentRequirements": "Nyaraka Zinazohitajika", "shipper": "Msafirishaji",
+      "shipmentDetails": "Maelezo ya Usafirishaji", "packageSummary": "Muhtasari wa Kifurushi", "applicantInfo": "Taarifa ya Mwombaji",
+      "productInfo": "Taarifa ya Bidhaa", "destinationInfo": "Taarifa ya Uendako", "endUserInfo": "Taarifa ya Mtumiaji wa Mwisho", "parties": "Wahusika",
+      "goods": "Bidhaa", "payment": "Malipo", "delivery": "Uwasilishaji", "clauses": "Vifungu"
+    },
+    "fields": {
+      "companyName": "Jina la Kampuni", "companySlogan": "Kauli Mbiu ya Kampuni", "companyAddress": "Anwani ya Kampuni",
+      "companyCity": "Jiji, Posta", "companyPhone": "Simu ya Kampuni", "companyFax": "Faksi ya Kampuni",
+      "invoiceNumber": "Nambari ya Ankara", "date": "Tarehe", "toName": "Kwa: Jina la Mpokeaji", "toCompany": "Kwa: Jina la Kampuni",
+      "toAddress": "Kwa: Anwani", "toCity": "Kwa: Jiji, Posta", "toPhone": "Kwa: Simu",
+      "shipToName": "Safirisha Kwa: Jina", "shipToCompany": "Safirisha Kwa: Kampuni", "shipToAddress": "Safirisha Kwa: Anwani",
+      "shipToCity": "Safirisha Kwa: Jiji, Posta", "shipToPhone": "Safirisha Kwa: Simu", "salesperson": "Muuaji",
+      "poNumber": "Nambari ya Agizo", "requisitioner": "Mwombaji", "shippedVia": "Imesafirishwa Kupitia", "fobPoint": "Eneo la F.O.B.",
+      "lineItems": "Vipengee vya Mstari", "subtotal": "Jumla ndogo", "salesTax": "Kodi ya Mauzo", "shippingHandling": "Usafirishaji",
+      "totalDue": "Jumla ya Deni", "comments": "Maoni", "contactInfo": "Mawasiliano ya Maswali",
+      "shipperName": "Jina la Msafirishaji/Muuzaji Nje", "shipperAddress": "Anwani ya Msafirishaji", "consigneeName": "Jina la Mpokeaji",
+      "consigneeAddress": "Anwani ya Mpokeaji", "invoiceDate": "Tarehe ya Ankara", "orderNumber": "Nambari ya Agizo",
+      "termsOfSale": "Masharti ya Uuzaji (Incoterms)", "reasonForExport": "Sababu ya Kuuza Nje", "lineItemsCommercial": "Vipengee vya Mstari",
+      "freightCharges": "Gharama za Usafirishaji", "insurance": "Bima", "totalAmount": "Jumla ya Kiasi", "declaration": "Tamko",
+      "applicantName": "Jina la Mwombaji", "applicantAddress": "Anwani ya Mwombaji", "beneficiaryName": "Jina la Mpokeaji",
+      "beneficiaryAddress": "Anwani ya Mpokeaji", "issuingBank": "Benki Inayotoa", "advisingBank": "Benki Mshauri",
+      "creditAmount": "Kiasi cha Mkopo", "currency": "Sarafu", "expiryDate": "Tarehe ya Mwisho", "goodsDescription": "Maelezo ya Bidhaa",
+      "requiredDocs": "Nyaraka Zinazohitajika", "dateOfShipment": "Tarehe ya Usafirishaji", "packageDetails": "Maelezo ya Kifurushi",
+      "totalPackages": "Jumla ya Vifurushi", "totalNetWeight": "Uzito Wote Halisi (kg)", "totalGrossWeight": "Uzito Wote wa Jumla (kg)",
+      "productDescription": "Maelezo ya Kina ya Bidhaa", "hsCode": "Msimbo wa HS", "quantity": "Idadi",
+      "destinationCountry": "Nchi ya Mwisho", "endUserName": "Jina la Mtumiaji wa Mwisho", "endUserAddress": "Anwani ya Mtumiaji wa Mwisho",
+      "sellerName": "Jina na Anwani ya Muuzaji", "buyerName": "Jina na Anwani ya Mnunuzi", "qualitySpecs": "Vipimo vya Ubora",
+      "price": "Bei (kwa kila kipimo na jumla)", "paymentTerms": "Masharti ya Malipo", "deliveryTerms": "Masharti ya Uwasilishaji (Incoterms)",
+      "shipmentDate": "Tarehe ya Mwisho ya Usafirishaji", "governingLaw": "Sheria Inayotumika na Mamlaka"
+    }
+  },
+  "tradeFinance": {
+    "options": {
+      "factoring": { "title": "Ufadhili wa Ankara", "description": "Badilisha ankara zako ziwe pesa taslimu mara moja" },
+      "exportFinance": { "title": "Fedha za Usafirishaji Nje", "description": "Fadhili usafirishaji wako wa kimataifa na uhakikishe malipo" },
+      "supplyChainFinance": { "title": "Fedha za Mnyororo wa Ugavi", "description": "Boresha mtaji wa kufanyia kazi katika mnyororo wote wa ugavi" },
+      "importFinance": { "title": "Fedha za Uagizaji", "description": "Pata ufadhili wa ununuzi wa bidhaa za kimataifa" },
+      "nonInterestFinance": { "title": "Fedha Zisizo na Riba", "description": "Ufumbuzi wa kifedha wa kimaadili bila riba" },
+      "startupTradeFinance": { "title": "Fedha za Biashara kwa Wanaoanza", "description": "Ufadhili maalum kwa biashara changa" }
+    },
+    "comparison": {
+      "type": "Aina", "processTime": "Muda wa Mchakato", "maxAmount": "Kiasi cha Juu", "interestRate": "Kiwango cha Riba", "term": "Muda",
+      "bestFor": {
+        "factoring": "Biashara zenye ankara ambazo hazijalipwa zinazohitaji pesa za haraka",
+        "exportFinance": "Wauzaji nje wanaosafirisha bidhaa kimataifa",
+        "supplyChainFinance": "Biashara zenye minyororo tata ya ugavi",
+        "importFinance": "Waagizaji wanaonunua bidhaa kutoka nje ya nchi",
+        "nonInterestFinance": "Biashara zinazotafuta ufadhili unaozingatia Sharia",
+        "startupTradeFinance": "Kampuni changa zenye historia ndogo ya biashara"
+      }
+    }
+  },
+  "wallet": {
+    "wallets": { "title": "Pochi", "metamask": "MetaMask", "coinbase": "Pochi ya Coinbase", "walletconnect": "WalletConnect" }
+  },
+  "productManagement": {
+    "toast": {
+      "saveSuccessTitle": "Bidhaa Imehifadhiwa",
+      "saveSuccessDescription": "Bidhaa '{{name}}' imehifadhiwa kwa mafanikio.",
+      "deleteSuccessTitle": "Bidhaa Imefutwa",
+      "deleteSuccessDescription": "Bidhaa '{{name}}' imefutwa."
+    }
+  },
+  "orderManagement": {
+    "statuses": {
+      "Pending": "Inasubiri",
+      "Processing": "Inashughulikiwa",
+      "Shipped": "Imesafirishwa",
+      "Delivered": "Imewasilishwa"
+    },
+    "toast": {
+      "statusChangeTitle": "Hali ya Agizo Imesasishwa",
+      "statusChangeDescription": "Agizo {{id}} limehamishiwa kwenye '{{status}}'."
+    }
+  },
+  "routePlanning": {
+    "title": "Upangaji Njia",
+    "description": "Panga madereva na magari yanayopatikana kwa usafirishaji unaosubiri.",
+    "awaitingRoute": "Inasubiri Mgawo wa Njia",
+    "activeRoutes": "Njia Zinazotumika",
+    "noAwaiting": "Hakuna usafirishaji unaosubiri njia.",
+    "noAwaitingAfterAI": "Usafirishaji wote unaosubiri umepangiwa na AI.",
+    "assignRoute": "Panga Njia",
+    "optimizeWithAI": "Boresha na AI",
+    "optimizing": "Inaboresha...",
+    "aiSuggestedPlan": "Mpango Uliopendekezwa na AI",
+    "aiPlanDescription": "AI imetoa mpango bora kwa usafirishaji unaosubiri. Pitia na uthibitishe hapa chini.",
+    "confirmPlan": "Thibitisha Mpango",
+    "discard": "Tupa",
+    "noSuggestions": "AI haikuweza kutoa mpango. Tafadhali panga mwenyewe.",
+    "modal": {
+      "title": "Panga Njia kwa {{shipmentId}}",
+      "route": "Njia:",
+      "selectVehicle": "Chagua Gari",
+      "chooseVehicle": "Chagua gari linalopatikana...",
+      "selectDriver": "Chagua Dereva",
+      "chooseDriver": "Chagua dereva anayepatikana..."
+    }
+  },
+  "disputeResolution": {
+    "title": "Kituo cha Utatuzi wa Mizozo",
+    "description": "Pitia na suluhisha mizozo kati ya wanunuzi na wauzaji.",
+    "disputeId": "ID ya Mzozo",
+    "orderId": "ID ya Agizo",
+    "parties": "Wahusika",
+    "reason": "Sababu",
+    "reviewCase": "Pitia Kesi",
+    "modal": {
+        "title": "Pitia Mzozo {{disputeId}}",
+        "partiesLabel": "Wahusika:",
+        "reasonLabel": "Sababu ya Mzozo:",
+        "dateFiledLabel": "Tarehe ya Kufungua:",
+        "currentStatusLabel": "Hali ya Sasa:",
+        "markInReview": "Weka alama kuwa Inapitiwa",
+        "markResolved": "Weka alama kuwa Umetatuliwa",
+        "aiAnalysis": "Uchambuzi wa AI",
+        "aiDescription": "Pata muhtasari na azimio lililopendekezwa na AI kwa mzozo huu.",
+        "analyzeButton": "Chambua na AI",
+        "summary": "Muhtasari",
+        "keyPoints": "Hoja Muhimu",
+        "suggestedResolution": "Azimio Lililopendekezwa"
+    }
+  }
+}

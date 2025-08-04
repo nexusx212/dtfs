@@ -1,0 +1,343 @@
+
+{
+  "common": {
+    "search": "بحث...",
+    "searchBy": "البحث حسب {{field}}...",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "back": "رجوع",
+    "next": "التالي",
+    "submit": "إرسال",
+    "close": "إغلاق",
+    "actions": "الإجراءات",
+    "status": "الحالة",
+    "details": "تفاصيل",
+    "all": "الكل",
+    "active": "نشط",
+    "inactive": "غير نشط",
+    "pending": "قيد الانتظار",
+    "selectOption": "اختر خيارًا...",
+    "noItemsFound": "لم يتم العثور على أي عناصر.",
+    "loading": "جاري التحميل...",
+    "thinking": "يفكر...",
+    "generating": "جاري الإنشاء...",
+    "viewDetails": "عرض التفاصيل",
+    "noAction": "لا توجد إجراءات متاحة",
+    "deleteConfirm": "هل أنت متأكد من رغبتك في حذف هذا؟ لا يمكن التراجع عن هذا الإجراء.",
+    "justNow": "الآن",
+    "print": "طباعة",
+    "share": "مشاركة",
+    "startOver": "ابدأ من جديد",
+    "inStock": "في المخزن",
+    "units": "وحدات",
+    "idLabel": "المعرف:",
+    "todayAt": "اليوم، {{time}}",
+    "yesterdayAt": "أمس، {{time}}"
+  },
+  "nav": {
+    "mainMenu": "القائمة الرئيسية",
+    "menu": "القائمة",
+    "Dashboard": "لوحة التحكم",
+    "User Onboarding": "إعداد المستخدم",
+    "Chat": "محادثة",
+    "Profile": "الملف الشخصي",
+    "Document Wizard": "معالج المستندات",
+    "Request Finance": "طلب تمويل",
+    "Marketplace": "السوق",
+    "Training": "التدريب",
+    "Wallet": "المحفظة",
+    "Product Management": "إدارة المنتجات",
+    "Order Management": "إدارة الطلبات",
+    "AI Product Recommendation": "اكتشاف المنتجات بالذكاء الاصطناعي",
+    "Supplier Management": "إدارة الموردين",
+    "Order Placement": "تقديم طلب",
+    "Quality Control": "مراقبة الجودة",
+    "Request Inspection": "طلب فحص",
+    "Contract Management": "إدارة العقود",
+    "Shipment Management": "إدارة الشحنات",
+    "Route Planning": "تخطيط المسار",
+    "Fleet Management": "إدارة الأسطول",
+    "Logistics Documentation": "وثائق الخدمات اللوجستية",
+    "Communication": "التواصل",
+    "Pricing & Quotes": "التسعير والعروض",
+    "Insurance Management": "إدارة التأمين",
+    "Customs Clearance": "التخليص الجمركي",
+    "Client Management": "إدارة العملاء",
+    "Commission Tracking": "تتبع العمولة",
+    "Training Access": "الوصول إلى التدريب",
+    "Local Support": "الدعم المحلي",
+    "Market Development": "تطوير السوق",
+    "Basic Analytics": "التحليلات الأساسية",
+    "User Management": "إدارة المستخدمين",
+    "Role Management": "إدارة الأدوار",
+    "System Configuration": "تكوين النظام",
+    "Content Moderation": "إدارة المحتوى",
+    "Dispute Resolution": "حل النزاعات",
+    "Financial Oversight": "الإشراف المالي",
+    "Analytics Access": "الوصول إلى التحليلات",
+    "Security Management": "إدارة الأمن",
+    "Compliance Monitoring": "مراقبة الامتثال",
+    "System Maintenance": "صيانة النظام",
+    "Exporter": "مُصدِّر",
+    "Buyer": "مشتري",
+    "Logistics": "الخدمات اللوجستية",
+    "Agent": "وكيل",
+    "Admin": "مسؤول"
+  },
+  "header": {
+    "searchPlaceholder": "ابحث عن المنتجات والطلبات والمستخدمين...",
+    "role": "الدور",
+    "logout": "تسجيل الخروج",
+    "languages": {
+        "en": "الإنجليزية",
+        "fr": "الفرنسية",
+        "sw": "السواحيلية",
+        "ar": "العربية",
+        "pt": "البرتغالية",
+        "ha": "الهوسا",
+        "yo": "اليوربا",
+        "ig": "الإيجبو"
+    }
+  },
+  "notifications": {
+    "title": "الإشعارات",
+    "markAllRead": "وضع علامة على الكل كمقروء",
+    "noNotifications": "ليس لديك إشعارات جديدة.",
+    "viewAll": "عرض كل الإشعارات",
+    "dynamic": {
+      "newOffer": {
+        "title": "عرض جديد من أمينة للاستيراد",
+        "description": "تم استلام عرض جديد لـ 'الكاجو العضوي'."
+      },
+      "shipmentDelayed": {
+        "title": "تأخر الشحنة",
+        "description": "تأخرت الشحنة SHP-AB12. الوقت المتوقع الجديد للوصول: 2024-06-28."
+      },
+      "fundsInEscrow": {
+        "title": "الأموال في الضمان",
+        "description": "قام المشتري بتمويل الضمان للطلب TRD-2024-003."
+      },
+      "disputeOpened": {
+        "title": "تم فتح نزاع",
+        "description": "تم فتح نزاع للطلب TRD-2024-002."
+      }
+    }
+  },
+  "search": {
+    "resultsFor": "نتائج البحث عن \"{{query}}\"",
+    "noResults": "لم يتم العثور على نتائج",
+    "categories": {
+        "products": "المنتجات",
+        "orders": "الطلبات",
+        "users": "المستخدمون",
+        "shipments": "الشحنات"
+    }
+  },
+  "login": {
+    "welcome": "أهلاً بك في منصة DTFS",
+    "selectRole": "اختر دورًا لتسجيل الدخول واستكشاف المنصة",
+    "loginAs": "تسجيل الدخول كـ"
+  },
+  "dashboard": {
+    "welcome": "مرحبًا بعودتك، {{name}}!",
+    "loggedInAs": "أنت مسجل الدخول حاليًا بصفتك:",
+    "quickActions": "إجراءات سريعة"
+  },
+  "maintenance": {
+    "title": "تحت الصيانة",
+    "description": "المنصة تخضع حاليًا للصيانة المجدولة. نعتذر عن أي إزعاج وسنعود للعمل قريبًا."
+  },
+  "profile": {
+    "title": "ملفي الشخصي",
+    "role": "الدور:",
+    "badgesTitle": "شاراتي التجارية",
+    "badgesDescription": "هذه هي شهاداتك وإنجازاتك المكتسبة على منصة DTFS.",
+    "badges": {
+      "certified": "معتمد للتصدير",
+      "financeApproved": "تمويل معتمد",
+      "crossBorder": "بائع عبر الحدود",
+      "compliant": "متوافق مع AfCFTA",
+      "topSeller": "أفضل بائع",
+      "verified": "تم التحقق منه بواسطة المنصة"
+    },
+    "noBadges": "لم تحصل على أي شارات بعد. استمر في التجارة لفتح الإنجازات!",
+    "summaryTitle": "ملخص الملف الشخصي بالذكاء الاصطناعي",
+    "summaryDescription": "أنشئ ملخصًا احترافيًا لملفك الشخصي وإنجازاتك.",
+    "generateSummary": "إنشاء ملخص",
+    "summaryError": "عذرًا، لم أتمكن من إنشاء ملخص الآن. يرجى المحاولة مرة أخرى لاحقًا."
+  },
+  "aiAssistant": {
+    "title": "مرحبًا بك في DTFS!",
+    "subtitle": "أنا آفا، مساعدك الذكي.",
+    "placeholder": "اسألني عن تمويل التجارة...",
+    "quickActionsTitle": "إجراءات سريعة",
+    "sources": "المصادر",
+    "quickActions": [
+      "كيف أتقدم بطلب تمويل تجاري؟",
+      "اشرح نظام الدفع PAPSS",
+      "مساعدة في إعداد المحفظة",
+      "ما هي أحدث تعريفات الشحن في غرب أفريقيا؟",
+      "كيف أتحقق من عملي؟",
+      "تواصل مع المشترين"
+    ],
+    "errorMessage": "عذرًا، أواجه مشكلة في الاتصال الآن. يرجى المحاولة مرة أخرى لاحقًا."
+  },
+  "chat": {
+    "title": "الرسائل",
+    "placeholder": "اكتب رسالتك...",
+    "offline": "غير متصل",
+    "online": "متصل",
+    "selectConversation": "اختر محادثة لبدء الدردشة",
+    "errorMessage": "عذرًا، لا يمكنني الرد في الوقت الحالي.",
+    "generatingSuggestions": "جاري إنشاء الاقتراحات...",
+    "suggestions": "الاقتراحات"
+  },
+  "docWizard": {
+    "pageTitle": "إنشاء مستندات التجارة",
+    "pageDescription": "أنشئ مستندات تجارية احترافية بسرعة باستخدام معالجنا الذكي",
+    "wizardTitle": "معالج المستندات",
+    "chooseTemplate": "اختر قالب مستند",
+    "fillInfo": "املأ المعلومات",
+    "reviewAndGenerate": "مراجعة وإنشاء",
+    "changeTemplate": "تغيير القالب",
+    "popularity": "الشعبية",
+    "generateButton": "إنشاء المستند",
+    "templates": {
+      "invoice": { "title": "فاتورة", "description": "أنشئ فاتورة احترافية لمبيعاتك، بناءً على قالب قياسي." },
+      "commercial-invoice": { "title": "فاتورة تجارية", "description": "أنشئ فواتير احترافية للمعاملات التجارية الدولية" },
+      "letter-of-credit": { "title": "طلب خطاب اعتماد", "description": "تقدم بطلب للحصول على خطاب اعتماد للمدفوعات الدولية الآمنة" },
+      "packing-list": { "title": "قائمة التعبئة", "description": "أنشئ قائمة تعبئة مفصلة لوثائق الشحن" },
+      "export-license": { "title": "طلب رخصة تصدير", "description": "تقدم بطلب للحصول على رخصة تصدير للبضائع الخاضعة للرقابة" },
+      "trade-contract": { "title": "عقد تجاري", "description": "أنشئ عقودًا تجارية شاملة بين الأطراف" }
+    },
+    "sections": {
+      "company": "الشركة", "invoiceInfo": "معلومات الفاتورة", "billTo": "فاتورة إلى", "shipTo": "شحن إلى", "details": "التفاصيل",
+      "summary": "الملخص", "footer": "التذييل", "shipperExporter": "الشاحن/المُصدِّر", "consignee": "المرسل إليه",
+      "shippingInfo": "معلومات الشحن", "productDetails": "تفاصيل المنتج", "declaration": "الإقرار", "applicant": "مقدم الطلب",
+      "beneficiary": "المستفيد", "issuingBank": "البنك المصدر", "advisingBank": "البنك المبلغ",
+      "creditDetails": "تفاصيل الائتمan", "documentRequirements": "المستندات المطلوبة", "shipper": "الشاحن",
+      "shipmentDetails": "تفاصيل الشحنة", "packageSummary": "ملخص الطرد", "applicantInfo": "معلومات مقدم الطلب",
+      "productInfo": "معلومات المنتج", "destinationInfo": "معلومات الوجهة", "endUserInfo": "معلومات المستخدم النهائي", "parties": "الأطراف",
+      "goods": "البضائع", "payment": "الدفع", "delivery": "التسليم", "clauses": "الشروط"
+    },
+    "fields": {
+      "companyName": "اسم الشركة", "companySlogan": "شعار الشركة", "companyAddress": "عنوان الشركة",
+      "companyCity": "المدينة، الرمز البريدي", "companyPhone": "هاتف الشركة", "companyFax": "فاكس الشركة",
+      "invoiceNumber": "رقم الفاتورة", "date": "التاريخ", "toName": "إلى: اسم المستلم", "toCompany": "إلى: اسم الشركة",
+      "toAddress": "إلى: العنوان", "toCity": "إلى: المدينة، الرمز البريدي", "toPhone": "إلى: الهاتف",
+      "shipToName": "شحن إلى: الاسم", "shipToCompany": "شحن إلى: الشركة", "shipToAddress": "شحن إلى: العنوان",
+      "shipToCity": "شحن إلى: المدينة، الرمز البريدي", "shipToPhone": "شحن إلى: الهاتف", "salesperson": "مندوب المبيعات",
+      "poNumber": "رقم طلب الشراء", "requisitioner": "الطالب", "shippedVia": "تم الشحن عبر", "fobPoint": "نقطة F.O.B.",
+      "lineItems": "بنود الفاتورة", "subtotal": "المجموع الفرعي", "salesTax": "ضريبة المبيعات", "shippingHandling": "الشحن والمناولة",
+      "totalDue": "المبلغ الإجمالي المستحق", "comments": "تعليقات", "contactInfo": "معلومات الاتصال للاستفسارات",
+      "shipperName": "اسم الشاحن/المُصدِّر", "shipperAddress": "عنوان الشاحن", "consigneeName": "اسم المرسل إليه",
+      "consigneeAddress": "عنوان المرسل إليه", "invoiceDate": "تاريخ الفاتورة", "orderNumber": "رقم الطلب",
+      "termsOfSale": "شروط البيع (Incoterms)", "reasonForExport": "سبب التصدير", "lineItemsCommercial": "بنود الفاتورة",
+      "freightCharges": "رسوم الشحن", "insurance": "التأمين", "totalAmount": "المبلغ الإجمالي", "declaration": "إقرار",
+      "applicantName": "اسم مقدم الطلب", "applicantAddress": "عنوان مقدم الطلب", "beneficiaryName": "اسم المستفيد",
+      "beneficiaryAddress": "عنوان المستفيد", "issuingBank": "البنك المصدر", "advisingBank": "البنك المبلغ",
+      "creditAmount": "مبلغ الائتمان", "currency": "العملة", "expiryDate": "تاريخ انتهاء الصلاحية", "goodsDescription": "وصف البضائع",
+      "requiredDocs": "المستندات المطلوبة", "dateOfShipment": "تاريخ الشحن", "packageDetails": "تفاصيل الطرد",
+      "totalPackages": "إجمالي عدد الطرود", "totalNetWeight": "الوزن الصافي الإجمالي (كجم)", "totalGrossWeight": "الوزن الإجمالي (كجم)",
+      "productDescription": "وصف مفصل للمنتج", "hsCode": "رمز HS", "quantity": "الكمية",
+      "destinationCountry": "بلد الوجهة النهائي", "endUserName": "اسم المستخدم النهائي", "endUserAddress": "عنوان المستخدم النهائي",
+      "sellerName": "اسم وعنوان البائع", "buyerName": "اسم وعنوان المشتري", "qualitySpecs": "مواصفات الجودة",
+      "price": "السعر (للوحدة والإجمالي)", "paymentTerms": "شروط الدفع", "deliveryTerms": "شروط التسليم (Incoterms)",
+      "shipmentDate": "آخر تاريخ للشحن", "governingLaw": "القانون الحاكم والاختصاص القضائي"
+    }
+  },
+  "tradeFinance": {
+    "options": {
+      "factoring": { "title": "التمويل بالخصم", "description": "حوّل مستحقاتك إلى تدفق نقدي فوري" },
+      "exportFinance": { "title": "تمويل التصدير", "description": "موّل صادراتك الدولية وأمّن المدفوعات" },
+      "supplyChainFinance": { "title": "تمويل سلسلة التوريد", "description": "حسّن رأس المال العامل عبر سلسلة التوريد" },
+      "importFinance": { "title": "تمويل الاستيراد", "description": "أمّن التمويل لمشتريات البضائع الدولية" },
+      "nonInterestFinance": { "title": "تمويل بدون فائدة", "description": "حلول تمويل أخلاقية بدون فوائد" },
+      "startupTradeFinance": { "title": "تمويل تجاري للشركات الناشئة", "description": "تمويل متخصص للشركات التجارية في مراحلها الأولى" }
+    },
+    "comparison": {
+      "type": "النوع", "processTime": "مدة المعالجة", "maxAmount": "المبلغ الأقصى", "interestRate": "سعر الفائدة", "term": "المدة",
+      "bestFor": {
+        "factoring": "الشركات التي لديها فواتير غير مدفوعة وتحتاج إلى سيولة فورية",
+        "exportFinance": "المصدرون الذين يشحنون البضائع دوليًا",
+        "supplyChainFinance": "الشركات ذات سلاسل التوريد المعقدة",
+        "importFinance": "المستوردون الذين يشترون البضائع من الخارج",
+        "nonInterestFinance": "الشركات التي تبحث عن تمويل متوافق مع الشريعة الإسلامية",
+        "startupTradeFinance": "الشركات في مراحلها الأولى ذات التاريخ التجاري المحدود"
+      }
+    }
+  },
+  "wallet": {
+    "wallets": { "title": "المحافظ", "metamask": "MetaMask", "coinbase": "محفظة Coinbase", "walletconnect": "WalletConnect" }
+  },
+  "productManagement": {
+    "toast": {
+      "saveSuccessTitle": "تم حفظ المنتج",
+      "saveSuccessDescription": "تم حفظ المنتج '{{name}}' بنجاح.",
+      "deleteSuccessTitle": "تم حذف المنتج",
+      "deleteSuccessDescription": "تم حذف المنتج '{{name}}'."
+    }
+  },
+  "orderManagement": {
+    "statuses": {
+      "Pending": "قيد الانتظار",
+      "Processing": "قيد المعالجة",
+      "Shipped": "تم الشحن",
+      "Delivered": "تم التسليم"
+    },
+    "toast": {
+      "statusChangeTitle": "تم تحديث حالة الطلب",
+      "statusChangeDescription": "تم نقل الطلب {{id}} إلى '{{status}}'."
+    }
+  },
+  "routePlanning": {
+    "title": "تخطيط المسار",
+    "description": "قم بتعيين السائقين والمركبات المتاحة للشحنات المعلقة.",
+    "awaitingRoute": "في انتظار تعيين المسار",
+    "activeRoutes": "المسارات النشطة",
+    "noAwaiting": "لا توجد شحنات في انتظار مسار.",
+    "noAwaitingAfterAI": "تم تعيين جميع الشحنات المعلقة بواسطة الذكاء الاصطناعي.",
+    "assignRoute": "تعيين المسار",
+    "optimizeWithAI": "تحسين باستخدام الذكاء الاصطناعي",
+    "optimizing": "جاري التحسين...",
+    "aiSuggestedPlan": "الخطة المقترحة من الذكاء الاصطناعي",
+    "aiPlanDescription": "قام الذكاء الاصطناعي بإنشاء خطة مثلى للشحنات المعلقة. قم بمراجعتها وتأكيدها أدناه.",
+    "confirmPlan": "تأكيد الخطة",
+    "discard": "تجاهل",
+    "noSuggestions": "لم يتمكن الذكاء الاصطناعي من إنشاء خطة. يرجى التعيين يدويًا.",
+    "modal": {
+      "title": "تعيين مسار لـ {{shipmentId}}",
+      "route": "المسار:",
+      "selectVehicle": "اختر مركبة",
+      "chooseVehicle": "اختر مركبة متاحة...",
+      "selectDriver": "اختر سائقًا",
+      "chooseDriver": "اختر سائقًا متاحًا..."
+    }
+  },
+  "disputeResolution": {
+    "title": "مركز حل النزاعات",
+    "description": "مراجعة وتسوية النزاعات بين المشترين والبائعين.",
+    "disputeId": "معرف النزاع",
+    "orderId": "معرف الطلب",
+    "parties": "الأطراف المعنية",
+    "reason": "السبب",
+    "reviewCase": "مراجعة الحالة",
+    "modal": {
+      "title": "مراجعة النزاع {{disputeId}}",
+      "partiesLabel": "الأطراف:",
+      "reasonLabel": "سبب النزاع:",
+      "dateFiledLabel": "تاريخ التقديم:",
+      "currentStatusLabel": "الحالة الحالية:",
+      "markInReview": "وضع علامة 'قيد المراجعة'",
+      "markResolved": "وضع علامة 'تم الحل'",
+      "aiAnalysis": "تحليل الذكاء الاصطناعي",
+      "aiDescription": "احصل على ملخص وحل مقترح لهذا النزاع بواسطة الذكاء الاصطناعي.",
+      "analyzeButton": "تحليل بواسطة الذكاء الاصطناعي",
+      "summary": "ملخص",
+      "keyPoints": "النقاط الرئيسية",
+      "suggestedResolution": "الحل المقترح"
+    }
+  }
+}

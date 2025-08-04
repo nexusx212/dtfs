@@ -1,0 +1,342 @@
+
+{
+  "common": {
+    "search": "Pesquisar...",
+    "searchBy": "Pesquisar por {{field}}...",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "delete": "Excluir",
+    "back": "Voltar",
+    "next": "Próximo",
+    "submit": "Enviar",
+    "close": "Fechar",
+    "actions": "Ações",
+    "status": "Status",
+    "details": "Detalhes",
+    "all": "Todos",
+    "active": "Ativo",
+    "inactive": "Inativo",
+    "pending": "Pendente",
+    "selectOption": "Selecione uma opção...",
+    "noItemsFound": "Nenhum item encontrado.",
+    "loading": "Carregando...",
+    "thinking": "Pensando...",
+    "generating": "Gerando...",
+    "viewDetails": "Ver Detalhes",
+    "noAction": "Nenhuma ação disponível",
+    "deleteConfirm": "Tem certeza de que deseja excluir isso? Esta ação não pode ser desfeita.",
+    "justNow": "Agora mesmo",
+    "startOver": "Começar de Novo",
+    "print": "Imprimir",
+    "share": "Compartilhar",
+    "inStock": "em estoque",
+    "units": "unidades",
+    "idLabel": "ID:",
+    "todayAt": "Hoje, {{time}}",
+    "yesterdayAt": "Ontem, {{time}}"
+  },
+  "nav": {
+    "mainMenu": "Menu Principal",
+    "menu": "Menu",
+    "Dashboard": "Painel",
+    "User Onboarding": "Integração de Usuário",
+    "Chat": "Chat",
+    "Profile": "Perfil",
+    "Document Wizard": "Assistente de Documentos",
+    "Request Finance": "Solicitar Financiamento",
+    "Marketplace": "Mercado",
+    "Training": "Treinamento",
+    "Wallet": "Carteira",
+    "Product Management": "Gestão de Produtos",
+    "Order Management": "Gestão de Pedidos",
+    "AI Product Recommendation": "Descoberta de Produtos por IA",
+    "Supplier Management": "Gestão de Fornecedores",
+    "Order Placement": "Fazer Pedido",
+    "Quality Control": "Controle de Qualidade",
+    "Request Inspection": "Solicitar Inspeção",
+    "Contract Management": "Gestão de Contratos",
+    "Shipment Management": "Gestão de Remessas",
+    "Route Planning": "Planejamento de Rotas",
+    "Fleet Management": "Gestão de Frota",
+    "Logistics Documentation": "Documentação Logística",
+    "Communication": "Comunicação",
+    "Pricing & Quotes": "Preços e Cotações",
+    "Insurance Management": "Gestão de Seguros",
+    "Customs Clearance": "Desembaraço Aduaneiro",
+    "Client Management": "Gestão de Clientes",
+    "Commission Tracking": "Acompanhamento de Comissões",
+    "Training Access": "Acesso ao Treinamento",
+    "Local Support": "Suporte Local",
+    "Market Development": "Desenvolvimento de Mercado",
+    "Basic Analytics": "Análise Básica",
+    "User Management": "Gestão de Usuários",
+    "Role Management": "Gestão de Funções",
+    "System Configuration": "Configuração do Sistema",
+    "Content Moderation": "Moderação de Conteúdo",
+    "Dispute Resolution": "Resolução de Disputas",
+    "Financial Oversight": "Supervisão Financeira",
+    "Analytics Access": "Acesso a Análises",
+    "Security Management": "Gestão de Segurança",
+    "Compliance Monitoring": "Monitoramento de Conformidade",
+    "System Maintenance": "Manutenção do Sistema",
+    "Exporter": "Exportador",
+    "Buyer": "Comprador",
+    "Logistics": "Logística",
+    "Agent": "Agente",
+    "Admin": "Admin"
+  },
+  "header": {
+    "searchPlaceholder": "Pesquisar produtos, pedidos, usuários...",
+    "role": "Função",
+    "logout": "Sair",
+    "languages": {
+        "en": "Inglês",
+        "fr": "Francês",
+        "sw": "Suaíli",
+        "ar": "Árabe",
+        "pt": "Português",
+        "ha": "Hauçá",
+        "yo": "Iorubá",
+        "ig": "Igbo"
+    }
+  },
+  "notifications": {
+    "title": "Notificações",
+    "markAllRead": "Marcar todas como lidas",
+    "noNotifications": "Você não tem nenhuma notificação nova.",
+    "viewAll": "Ver todas as notificações",
+    "dynamic": {
+      "newOffer": {
+        "title": "Nova Oferta da Amina Imports",
+        "description": "Recebida uma nova oferta para 'Castanhas de Caju Orgânicas'."
+      },
+      "shipmentDelayed": {
+        "title": "Remessa Atrasada",
+        "description": "A remessa SHP-AB12 está atrasada. Nova ETA: 28/06/2024."
+      },
+      "fundsInEscrow": {
+        "title": "Fundos em Garantia",
+        "description": "O comprador financiou a garantia para o pedido TRD-2024-003."
+      },
+      "disputeOpened": {
+        "title": "Disputa Aberta",
+        "description": "Uma disputa foi aberta para o pedido TRD-2024-002."
+      }
+    }
+  },
+   "search": {
+    "resultsFor": "Resultados para \"{{query}}\"",
+    "noResults": "Nenhum resultado encontrado",
+    "categories": {
+        "products": "Produtos",
+        "orders": "Pedidos",
+        "users": "Usuários",
+        "shipments": "Remessas"
+    }
+  },
+  "login": {
+    "welcome": "Bem-vindo à Plataforma DTFS",
+    "selectRole": "Selecione uma função para entrar e explorar a plataforma",
+    "loginAs": "Entrar como"
+  },
+  "dashboard": {
+    "welcome": "Bem-vindo de volta, {{name}}!",
+    "loggedInAs": "Você está atualmente logado como:",
+    "quickActions": "Ações Rápidas"
+  },
+  "aiAssistant": {
+    "title": "Bem-vindo ao DTFS!",
+    "subtitle": "Eu sou a Ava, sua assistente de IA.",
+    "placeholder": "Pergunte-me sobre financiamento comercial...",
+    "quickActionsTitle": "Ações rápidas",
+    "sources": "Fontes",
+    "quickActions": [
+      "Como solicito financiamento comercial?",
+      "Explique o sistema de pagamento PAPSS",
+      "Ajuda com a configuração da carteira",
+      "Quais são as últimas tarifas de frete na África Ocidental?",
+      "Como verifico minha empresa?",
+      "Conecte-se com compradores"
+    ],
+    "errorMessage": "Desculpe, estou com problemas para conectar no momento. Por favor, tente novamente mais tarde."
+  },
+  "chat": {
+    "title": "Mensagens",
+    "placeholder": "Digite sua mensagem...",
+    "offline": "Offline",
+    "online": "Online",
+    "selectConversation": "Selecione uma conversa para começar a conversar",
+    "errorMessage": "Desculpe, não consigo responder no momento.",
+    "generatingSuggestions": "Gerando sugestões...",
+    "suggestions": "Sugestões"
+  },
+  "profile": {
+    "title": "Meu Perfil",
+    "role": "Função:",
+    "badgesTitle": "Meus Emblemas Comerciais",
+    "badgesDescription": "Estas são suas certificações e conquistas ganhas na plataforma DTFS.",
+    "badges": {
+      "certified": "Pronto para Exportação Certificado",
+      "financeApproved": "Financiamento Aprovado",
+      "crossBorder": "Vendedor Transfronteiriço",
+      "compliant": "Conforme AfCFTA",
+      "topSeller": "Melhor Vendedor",
+      "verified": "Verificado pela Plataforma"
+    },
+    "noBadges": "Você ainda não ganhou nenhum emblema. Continue negociando para desbloquear conquistas!",
+    "summaryTitle": "Resumo de Perfil por IA",
+    "summaryDescription": "Gere um resumo profissional do seu perfil e conquistas.",
+    "generateSummary": "Gerar Resumo",
+    "summaryError": "Desculpe, não consegui gerar um resumo no momento. Por favor, tente novamente mais tarde."
+  },
+  "maintenance": {
+    "title": "Em Manutenção",
+    "description": "A plataforma está atualmente passando por manutenção programada. Pedimos desculpas por qualquer inconveniente e estaremos de volta em breve."
+  },
+  "docWizard": {
+    "pageTitle": "Gerar Documentos Comerciais",
+    "pageDescription": "Crie documentos comerciais profissionais rapidamente com nosso assistente inteligente",
+    "chooseTemplate": "Escolher Modelo de Documento",
+    "fillInfo": "Preencher Informações",
+    "reviewAndGenerate": "Revisar e Gerar",
+    "changeTemplate": "Mudar Modelo",
+    "popularity": "Popularidade",
+    "generateButton": "Gerar Documento",
+    "templates": {
+        "invoice": { "title": "Fatura", "description": "Gere uma fatura profissional para suas vendas, com base em um modelo padrão." },
+        "commercial-invoice": { "title": "Fatura Comercial", "description": "Crie faturas profissionais para transações comerciais internacionais" },
+        "letter-of-credit": { "title": "Solicitação de Carta de Crédito", "description": "Solicite carta de crédito para pagamentos internacionais seguros" },
+        "packing-list": { "title": "Lista de Embalagem", "description": "Gere uma lista de embalagem detalhada para a documentação da remessa" },
+        "export-license": { "title": "Solicitação de Licença de Exportação", "description": "Solicite licença de exportação para mercadorias regulamentadas" },
+        "trade-contract": { "title": "Contrato Comercial", "description": "Crie contratos comerciais abrangentes entre as partes" }
+    },
+    "sections": {
+        "company": "Empresa", "invoiceInfo": "Informações da Fatura", "billTo": "Faturar Para", "shipTo": "Enviar Para", "details": "Detalhes",
+        "summary": "Resumo", "footer": "Rodapé", "shipperExporter": "Remetente/Exportador", "consignee": "Destinatário",
+        "shippingInfo": "Informações de Envio", "productDetails": "Detalhes do Produto", "declaration": "Declaração", "applicant": "Solicitante",
+        "beneficiary": "Beneficiário", "issuingBank": "Banco Emissor", "advisingBank": "Banco Avisador",
+        "creditDetails": "Detalhes do Crédito", "documentRequirements": "Documentos Necessários", "shipper": "Remetente",
+        "shipmentDetails": "Detalhes da Remessa", "packageSummary": "Resumo do Pacote", "applicantInfo": "Informações do Solicitante",
+        "productInfo": "Informações do Produto", "destinationInfo": "Informações do Destino", "endUserInfo": "Informações do Usuário Final", "parties": "Partes",
+        "goods": "Mercadorias", "payment": "Pagamento", "delivery": "Entrega", "clauses": "Cláusulas"
+    },
+    "fields": {
+        "companyName": "Nome da Empresa", "companySlogan": "Slogan da Empresa", "companyAddress": "Endereço da Empresa",
+        "companyCity": "Cidade, Estado, CEP", "companyPhone": "Telefone da Empresa", "companyFax": "Fax da Empresa",
+        "invoiceNumber": "Fatura nº", "date": "Data", "toName": "Para: Nome do Destinatário", "toCompany": "Para: Nome da Empresa",
+        "toAddress": "Para: Endereço", "toCity": "Para: Cidade, Estado, CEP", "toPhone": "Para: Telefone",
+        "shipToName": "Enviar Para: Nome", "shipToCompany": "Enviar Para: Empresa", "shipToAddress": "Enviar Para: Endereço",
+        "shipToCity": "Enviar Para: Cidade, CEP", "shipToPhone": "Enviar Para: Telefone", "salesperson": "Vendedor",
+        "poNumber": "Nº do Pedido de Compra", "requisitioner": "Requisitante", "shippedVia": "Enviado Via", "fobPoint": "Ponto F.O.B.",
+        "lineItems": "Itens da Linha", "subtotal": "Subtotal", "salesTax": "Imposto sobre Vendas", "shippingHandling": "Frete e Manuseio",
+        "totalDue": "Total a Pagar", "comments": "Comentários", "contactInfo": "Contato para Dúvidas",
+        "shipperName": "Nome do Remetente/Exportador", "shipperAddress": "Endereço do Remetente", "consigneeName": "Nome do Destinatário",
+        "consigneeAddress": "Endereço do Destinatário", "invoiceDate": "Data da Fatura", "orderNumber": "Nº do Pedido",
+        "termsOfSale": "Termos de Venda (Incoterms)", "reasonForExport": "Motivo da Exportação", "lineItemsCommercial": "Itens da Linha",
+        "freightCharges": "Custos de Frete", "insurance": "Seguro", "totalAmount": "Valor Total", "declaration": "Declaração",
+        "applicantName": "Nome do Solicitante", "applicantAddress": "Endereço do Solicitante", "beneficiaryName": "Nome do Beneficiário",
+        "beneficiaryAddress": "Endereço do Beneficiário", "issuingBank": "Banco Emissor", "advisingBank": "Banco Avisador",
+        "creditAmount": "Valor do Crédito", "currency": "Moeda", "expiryDate": "Data de Vencimento", "goodsDescription": "Descrição das Mercadorias",
+        "requiredDocs": "Documentos Necessários", "dateOfShipment": "Data de Embarque", "packageDetails": "Detalhes do Pacote",
+        "totalPackages": "Número Total de Pacotes", "totalNetWeight": "Peso Líquido Total (kg)", "totalGrossWeight": "Peso Bruto Total (kg)",
+        "productDescription": "Descrição Detalhada do Produto", "hsCode": "Código HS", "quantity": "Quantidade",
+        "destinationCountry": "País de Destino Final", "endUserName": "Nome do Usuário Final", "endUserAddress": "Endereço do Usuário Final",
+        "sellerName": "Nome e Endereço do Vendedor", "buyerName": "Nome e Endereço do Comprador", "qualitySpecs": "Especificações de Qualidade",
+        "price": "Preço (por unidade e total)", "paymentTerms": "Termos de Pagamento", "deliveryTerms": "Termos de Entrega (Incoterms)",
+        "shipmentDate": "Data Máxima de Embarque", "governingLaw": "Lei Aplicável e Jurisdição"
+    }
+  },
+  "tradeFinance": {
+    "options": {
+        "factoring": { "title": "Factoring", "description": "Converta suas contas a receber em fluxo de caixa imediato" },
+        "exportFinance": { "title": "Financiamento à Exportação", "description": "Financie suas exportações internacionais e garanta pagamentos" },
+        "supplyChainFinance": { "title": "Financiamento da Cadeia de Suprimentos", "description": "Otimize o capital de giro em toda a cadeia de suprimentos" },
+        "importFinance": { "title": "Financiamento à Importação", "description": "Garanta financiamento para compras de mercadorias internacionais" },
+        "nonInterestFinance": { "title": "Financiamento sem Juros", "description": "Soluções de financiamento éticas sem cobrança de juros" },
+        "startupTradeFinance": { "title": "Financiamento Comercial para Startups", "description": "Financiamento especializado para empresas de comércio em estágio inicial" }
+    },
+    "comparison": {
+      "type": "Tipo", "processTime": "Tempo de Processamento", "maxAmount": "Valor Máximo", "interestRate": "Taxa de Juros", "term": "Prazo",
+      "bestFor": {
+        "factoring": "Empresas com faturas não pagas que precisam de caixa imediato",
+        "exportFinance": "Exportadores que enviam mercadorias internacionalmente",
+        "supplyChainFinance": "Empresas com cadeias de suprimentos complexas",
+        "importFinance": "Importadores que compram mercadorias do exterior",
+        "nonInterestFinance": "Empresas que buscam financiamento compatível com a Sharia",
+        "startupTradeFinance": "Empresas em estágio inicial com histórico comercial limitado"
+      }
+    }
+  },
+  "wallet": {
+    "wallets": { "title": "Carteiras", "metamask": "MetaMask", "coinbase": "Carteira Coinbase", "walletconnect": "WalletConnect" }
+  },
+  "productManagement": {
+    "toast": {
+      "saveSuccessTitle": "Produto Salvo",
+      "saveSuccessDescription": "O produto '{{name}}' foi salvo com sucesso.",
+      "deleteSuccessTitle": "Produto Excluído",
+      "deleteSuccessDescription": "O produto '{{name}}' foi excluído."
+    }
+  },
+  "orderManagement": {
+    "statuses": {
+      "Pending": "Pendente",
+      "Processing": "Processando",
+      "Shipped": "Enviado",
+      "Delivered": "Entregue"
+    },
+    "toast": {
+      "statusChangeTitle": "Status do Pedido Atualizado",
+      "statusChangeDescription": "O pedido {{id}} foi movido para '{{status}}'."
+    }
+  },
+  "routePlanning": {
+    "title": "Planejamento de Rotas",
+    "description": "Atribua motoristas e veículos disponíveis para remessas pendentes.",
+    "awaitingRoute": "Aguardando Atribuição de Rota",
+    "activeRoutes": "Rotas Ativas",
+    "noAwaiting": "Nenhuma remessa aguardando rota.",
+    "noAwaitingAfterAI": "Todas as remessas pendentes foram atribuídas pela IA.",
+    "assignRoute": "Atribuir Rota",
+    "optimizeWithAI": "Otimizar com IA",
+    "optimizing": "Otimizando...",
+    "aiSuggestedPlan": "Plano Sugerido pela IA",
+    "aiPlanDescription": "A IA gerou um plano ideal para as remessas pendentes. Revise e confirme abaixo.",
+    "confirmPlan": "Confirmar Plano",
+    "discard": "Descartar",
+    "noSuggestions": "A IA não conseguiu gerar um plano. Por favor, atribua manualmente.",
+    "modal": {
+      "title": "Atribuir Rota para {{shipmentId}}",
+      "route": "Rota:",
+      "selectVehicle": "Selecionar Veículo",
+      "chooseVehicle": "Escolha um veículo disponível...",
+      "selectDriver": "Selecionar Motorista",
+      "chooseDriver": "Escolha um motorista disponível..."
+    }
+  },
+  "disputeResolution": {
+    "title": "Centro de Resolução de Disputas",
+    "description": "Revise e medie disputas entre compradores e vendedores.",
+    "disputeId": "ID da Disputa",
+    "orderId": "ID do Pedido",
+    "parties": "Partes Envolvidas",
+    "reason": "Motivo",
+    "reviewCase": "Revisar Caso",
+    "modal": {
+        "title": "Revisar Disputa {{disputeId}}",
+        "partiesLabel": "Partes:",
+        "reasonLabel": "Motivo da Disputa:",
+        "dateFiledLabel": "Data de Abertura:",
+        "currentStatusLabel": "Status Atual:",
+        "markInReview": "Marcar como Em Revisão",
+        "markResolved": "Marcar como Resolvido",
+        "aiAnalysis": "Análise de IA",
+        "aiDescription": "Obtenha um resumo e uma resolução sugerida por IA para esta disputa.",
+        "analyzeButton": "Analisar com IA",
+        "summary": "Resumo",
+        "keyPoints": "Pontos Chave",
+        "suggestedResolution": "Resolução Sugerida"
+    }
+  }
+}

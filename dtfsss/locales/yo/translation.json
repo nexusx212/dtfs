@@ -1,0 +1,299 @@
+
+{
+  "common": {
+    "search": "Wá...",
+    "searchBy": "Wá nípa {{field}}...",
+    "save": "Fipamọ́",
+    "cancel": "Fagilé",
+    "edit": "Ṣatúnṣe",
+    "delete": "Paarẹ́",
+    "back": "Padà",
+    "next": "T’ó kan",
+    "submit": "Fi sílẹ̀",
+    "close": "Tì",
+    "actions": "Àwọn Iṣẹ́",
+    "status": "Ipo",
+    "details": "Àlàyé Kíkún",
+    "all": "Gbogbo",
+    "active": "Lílò",
+    "inactive": "Aìlò",
+    "pending": "Dúró de",
+    "selectOption": "Yan aṣayan kan...",
+    "noItemsFound": "Kò sí ohun kankan.",
+    "loading": "Ń gbe sílẹ̀...",
+    "thinking": "Ń rò...",
+    "generating": "Ń ṣe...",
+    "viewDetails": "Wo Àlàyé Kíkún",
+    "noAction": "Kò sí iṣẹ́ kankan",
+    "deleteConfirm": "Ṣé o dá ọ lójú pé o fẹ́ pa èyí rẹ́? Kò ṣeé padà sẹ́yìn.",
+    "justNow": "Nísinsìnyí",
+    "print": "Tẹ̀ jade",
+    "share": "Pín",
+    "startOver": "Bẹ̀rẹ̀ Látitun",
+    "inStock": "nínú ìpamọ́",
+    "units": "ìwọ̀n",
+    "idLabel": "ID:",
+    "todayAt": "Lónìí, {{time}}",
+    "yesterdayAt": "Lánàá, {{time}}"
+  },
+  "nav": {
+    "mainMenu": "Akojọ aṣayan akọkọ",
+    "menu": "Akojọ aṣayan",
+    "Dashboard": "Dásíbọ́ọ̀dù",
+    "User Onboarding": "Ìforúkọsílẹ̀ Olùlò",
+    "Chat": "Ìjíròrò",
+    "Profile": "Profaìlì",
+    "Document Wizard": "Olùrànlọ́wọ́ Ìwé",
+    "Request Finance": "Beere fún Ìnáwó",
+    "Marketplace": "Ọjà",
+    "Training": "Ìdánilẹ́kọ̀ọ́",
+    "Wallet": "Àpamọ́wọ́",
+    "Product Management": "Ìṣàkóso Ọjà",
+    "Order Management": "Ìṣàkóso Àṣẹ",
+    "AI Product Recommendation": "Ìwádìí Ọjà pẹ̀lú AI",
+    "Supplier Management": "Ìṣàkóso Olùpèsè",
+    "Order Placement": "Gbigbe Àṣẹ",
+    "Quality Control": "Ìṣàkóso Didara",
+    "Request Inspection": "Ìbere Ayewo",
+    "Contract Management": "Ìṣàkóso Ìwé Àdéhùn",
+    "Shipment Management": "Ìṣàkóso Gbigbe Ọjà",
+    "Route Planning": "Ṣiṣe Ètò Ọ̀nà",
+    "Fleet Management": "Ìṣàkóso Ọkọ̀",
+    "Logistics Documentation": "Ìwé Iṣẹ́ Logistics",
+    "Communication": "Ìbáraẹnisọ̀rọ̀",
+    "Pricing & Quotes": "Ìdíyelé & Ìsọfúnni",
+    "Insurance Management": "Ìṣàkóso Ìdánilójú",
+    "Customs Clearance": "Ìfọwọ́sí Kọ́stọ́ọ̀mù",
+    "Client Management": "Ìṣàkóso Oníbàárà",
+    "Commission Tracking": "Ìtọpinpin Kọmíṣọ́ọ̀nù",
+    "Training Access": "Wiwọle sí Ìdánilẹ́kọ̀ọ́",
+    "Local Support": "Ìrànlọ́wọ́ Agbègbè",
+    "Market Development": "Ìdàgbàsókè Ọjà",
+    "Basic Analytics": "Àtúpalẹ̀ Alákọ̀ọ́bẹ̀rẹ̀",
+    "User Management": "Ìṣàkóso Olùlò",
+    "Role Management": "Ìṣàkóso Ipa",
+    "System Configuration": "Ìṣètò Ètò",
+    "Content Moderation": "Ìṣàkóso Àkóónú",
+    "Dispute Resolution": "Ìyanjú Àríyànjiyàn",
+    "Financial Oversight": "Ìṣàkóso Owó",
+    "Analytics Access": "Wiwọle sí Àtúpalẹ̀",
+    "Security Management": "Ìṣàkóso Ààbò",
+    "Compliance Monitoring": "Ìṣàkóso Ìbámu",
+    "System Maintenance": "Ìtọ́jú Ètò",
+    "Exporter": "Olùtajà sí Òkè Òkun",
+    "Buyer": "Olùrajà",
+    "Logistics": "Logistics",
+    "Agent": "Aṣojú",
+    "Admin": "Alábòójútó"
+  },
+  "header": {
+    "searchPlaceholder": "Wá...",
+    "role": "Ipa",
+    "logout": "Jáde",
+    "languages": {
+        "en": "Gẹ̀ẹ́sì",
+        "fr": "Faransé",
+        "sw": "Swahili",
+        "ar": "Lárúbáwá",
+        "pt": "Pọ́rtúgà",
+        "ha": "Hausa",
+        "yo": "Yorùbá",
+        "ig": "Igbo"
+    }
+  },
+  "login": {
+    "welcome": "Kaabọ si Platform DTFS",
+    "selectRole": "Yan ipa kan lati wọle ki o si ṣawari platform",
+    "loginAs": "Wọle gẹ́gẹ́ bí"
+  },
+  "dashboard": {
+    "welcome": "Kaabọ padà, {{name}}!",
+    "loggedInAs": "O ti wọle lọwọlọwọ gẹ́gẹ́ bí:",
+    "quickActions": "Àwọn Iṣẹ́ Yíyára"
+  },
+  "aiAssistant": {
+    "title": "Kaabọ si DTFS!",
+    "subtitle": "Èmi ni Ava, olùrànlọ́wọ́ AI rẹ.",
+    "placeholder": "Béèrè lọ́wọ́ mi nípa ìnáwó ìdókòwò...",
+    "quickActionsTitle": "Àwọn iṣẹ́ yíyára",
+    "sources": "Àwọn Orísun",
+    "quickActions": [
+      "Báwo ni mo ṣe lè beere fún ìnáwó ìdókòwò?",
+      "Ṣàlàyé ètò ìsanwó PAPSS",
+      "Ìrànlọ́wọ́ pẹ̀lú ìṣètò àpamọ́wọ́",
+      "Kí ni àwọn owó ìfiránṣẹ́ tuntun ní Ìwọ̀-Oòrùn Áfíríkà?",
+      "Báwo ni mo ṣe lè jẹ́rìí sí iṣẹ́ mi?",
+      "Sopọ̀ pẹ̀lú àwọn olùrajà"
+    ],
+    "errorMessage": "Má bínú, mo ń ní ìṣòro láti sopọ̀ nísinsìnyí. Jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan síi nígbà tó yá."
+  },
+  "chat": {
+    "title": "Àwọn Ifiranṣẹ",
+    "placeholder": "Tẹ ifiranṣẹ rẹ...",
+    "offline": "Aìlò",
+    "online": "Lílò",
+    "selectConversation": "Yan ìjíròrò kan láti bẹ̀rẹ̀ sí í sọ̀rọ̀",
+    "errorMessage": "Má bínú, n kò lè dáhùn ní àkókò yìí.",
+    "generatingSuggestions": "Ń ṣe àwọn àbá...",
+    "suggestions": "Àwọn àbá"
+  },
+  "profile": {
+    "title": "Profaìlì Mi",
+    "role": "Ipa:",
+    "badgesTitle": "Àwọn Àmì Ìdókòwò Mi",
+    "badgesDescription": "Àwọn wọ̀nyí ni àwọn ìwé-ẹ̀rí àti àṣeyọrí rẹ tí o ti gbà lórí pẹpẹ DTFS.",
+    "badges": {
+      "certified": "Oníwèé-ẹ̀rí fún Ìtajà sí Òkè Òkun",
+      "financeApproved": "Ìnáwó tí a fọwọ́sí",
+      "crossBorder": "Olùtajà Láàárín Orílẹ̀-èdè",
+      "compliant": "Ìbámu pẹ̀lú AfCFTA",
+      "topSeller": "Olùtajà tó dára jù",
+      "verified": "Tí Pẹpẹ jẹ́rìí sí"
+    },
+    "noBadges": "O kò tíì gba àmì kankan. Máa bá a lọ nínú ìdókòwò láti ṣí àwọn àṣeyọrí sílẹ̀!",
+    "summaryTitle": "Àkópọ̀ Profaìlì AI",
+    "summaryDescription": "Ṣe àkópọ̀ ọ̀jọ̀gbọ́n ti profaìlì àti àwọn àṣeyọrí rẹ.",
+    "generateSummary": "Ṣe Àkópọ̀",
+    "summaryError": "Má bínú, n kò lè ṣe àkópọ̀ ní àkókò yìí. Jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan síi nígbà tó yá."
+  },
+  "maintenance": {
+    "title": "Ní Abẹ́ Ìtọ́jú",
+    "description": "Pẹpẹ yìí wà lábẹ́ ìtọ́jú tí a ṣètò lọ́wọ́lọ́wọ́. A tọrọ àforíjì fún ìdènàkọ́kọ́ èyíkéyìí, a ó sì padà wá sórí ètò láìpẹ́."
+  },
+  "wallet": {
+      "papss": {
+        "title": "PAPSS",
+        "papssDescription": "Sopọ̀ pẹ̀lú Ètò Ìsanwó àti Ìyanjú Gbogbogbò Áfíríkà fún àwọn ìsanwó láàárín orílẹ̀-èdè tó yára, tí kò ná owó púpọ̀ ní àwọn owó agbègbè.",
+        "linkAccount": "So Àpamọ́ PAPSS",
+        "participantId": "ID Alákòópà PAPSS",
+        "accountNumber": "Nọ́mbà Àpamọ́ Owó Agbègbè",
+        "linkButton": "So Àpamọ́",
+        "linkedAccount": "Àpamọ́ PAPSS tí a so",
+        "unlinkButton": "Já àpamọ́ kúrò",
+        "makePayment": "Ṣe Ìsanwó PAPSS",
+        "recipientId": "ID Olùgbà Alákòópà",
+        "sendButton": "Fi Ìsanwó ránṣẹ́ nípasẹ̀ PAPSS",
+        "linkSuccessTitle": "A ti so Àpamọ́ PAPSS pẹ̀lú Àṣeyọrí",
+        "linkSuccessDescription": "A ti so àpamọ́ PAPSS rẹ pẹ̀lú ID {{id}} pẹ̀lú àṣeyọrí.",
+        "paymentSuccessTitle": "A ti fi Ìsanwó PAPSS ránṣẹ́",
+        "paymentSuccessDescription": "A ti fi ${{amount}} ránṣẹ́ sí {{recipientId}} nípasẹ̀ PAPSS pẹ̀lú àṣeyọrí."
+    }
+  },
+  "docWizard": {
+    "pageTitle": "Ṣe Àwọn Ìwé Ìdókòwò",
+    "pageDescription": "Ṣe àwọn ìwé ìdókòwò ọ̀jọ̀gbọ́n ní kíá pẹ̀lú olùrànlọ́wọ́ wa onílàákàyè",
+    "wizardTitle": "Olùrànlọ́wọ́ Ìwé",
+    "chooseTemplate": "Yan Àpẹẹrẹ Ìwé",
+    "fillInfo": "Kún Àlàyé",
+    "reviewAndGenerate": "Ṣàyẹ̀wò & Ṣe",
+    "searchPlaceholder": "Wá àwọn àpẹẹrẹ...",
+    "allCategories": "Gbogbo Àwọn Ẹ̀ka",
+    "tradeFinance": "Ìnáwó Ìdókòwò",
+    "shipping": "Gbigbe Ọjà",
+    "legal": "Tí ó jẹmọ́ òfin",
+    "commercial": "Tí ó jẹmọ́ ìdókòwò",
+    "progress": "Ìlọsíwájú",
+    "generateButton": "Ṣe Ìwé",
+    "recentDocs": "Àwọn Ìwé Tuntun",
+    "templates": {
+      "commercial-invoice": {
+        "title": "Ìwé Ìsanwó Ìdókòwò",
+        "description": "Ṣe àwọn ìwé ìsanwó ọ̀jọ̀gbọ́n fún àwọn ìdókòwò àgbáyé"
+      },
+      "letter-of-credit": {
+        "title": "Ìbere fún Lẹ́tà Kírẹ́dìítì",
+        "description": "Beere fún lẹ́tà kírẹ́dìítì fún àwọn ìsanwó àgbáyé tí ó ní ààbò"
+      },
+      "packing-list": {
+        "title": "Àkójọpọ̀ Ohun Èlò",
+        "description": "Ṣe àkójọpọ̀ ohun èlò tí ó kún fún àlàyé fún ìwé gbigbe ọjà"
+      },
+      "export-license": {
+        "title": "Ìbere fún Láàyè Ìtajà sí Òkè Òkun",
+        "description": "Beere fún láàyè ìtajà sí òkè òkun fún àwọn ọjà tí a ṣàkóso"
+      },
+      "trade-contract": {
+        "title": "Ìwé Àdéhùn Ìdókòwò",
+        "description": "Ṣe àwọn ìwé àdéhùn ìdókòwò tí ó péye láàárín àwọn ẹgbẹ́"
+      }
+    }
+  },
+  "marketplace": {
+    "pageTitle": "Ṣawari Àwọn Ọjà Áfíríkà",
+    "pageDescription": "Sopọ̀ pẹ̀lú àwọn olùtajà sí òkè òkun tí a ti fìdímúlẹ̀ kí o sì ṣawari àwọn ọjà didara láti gbogbo kọ́ńtínẹ́ǹtì Áfíríkà",
+    "title": "Ọjà AfCFTA",
+    "searchPlaceholder": "Wá 'cashew nuts' tàbí 'kenya'...",
+    "sortBy": "Tò nípa: Tuntun jùlọ",
+    "showingProducts": "Ó ń fi ọjà {{count}} hàn",
+    "contactSeller": "Kan sí Olùtajà",
+    "verifiedSeller": "Olùtajà tí a fìdímúlẹ̀"
+  },
+  "productManagement": {
+    "toast": {
+      "saveSuccessTitle": "A ti fipamọ́ Ọjà",
+      "saveSuccessDescription": "A ti fipamọ́ ọjà '{{name}}' pẹ̀lú àṣeyọrí.",
+      "deleteSuccessTitle": "A ti paarẹ́ Ọjà",
+      "deleteSuccessDescription": "A ti paarẹ́ ọjà '{{name}}'."
+    }
+  },
+  "orderManagement": {
+    "statuses": {
+      "Pending": "Dúró de",
+      "Processing": "Ń ṣiṣẹ́",
+      "Shipped": "A ti gbe lọ",
+      "Delivered": "A ti fi ránṣẹ́"
+    },
+    "toast": {
+      "statusChangeTitle": "A ti ṣe àgbéyẹ̀wò Ipo Àṣẹ",
+      "statusChangeDescription": "A ti gbe àṣẹ {{id}} lọ sí '{{status}}'."
+    }
+  },
+  "routePlanning": {
+    "title": "Ṣiṣe Ètò Ọ̀nà",
+    "description": "Fi àwọn awakọ̀ àti ọkọ̀ tó wà sílẹ̀ fún àwọn ẹrù tó ń dúró.",
+    "awaitingRoute": "Ń Dúró de Ìyansilẹ Ọ̀nà",
+    "activeRoutes": "Àwọn Ọ̀nà Tó Ń Lọ Lọ́wọ́",
+    "noAwaiting": "Kò sí ẹrù tó ń dúró de ọ̀nà.",
+    "noAwaitingAfterAI": "Gbogbo àwọn ẹrù tó ń dúró ni AI ti yàn fún.",
+    "assignRoute": "Yan Ọ̀nà",
+    "optimizeWithAI": "Ṣe Àtàtúnṣe pẹ̀lú AI",
+    "optimizing": "Ń ṣe àtàtúnṣe...",
+    "aiSuggestedPlan": "Ètò tí AI Dábàá",
+    "aiPlanDescription": "AI ti ṣe ètò tó dára jù fún àwọn ẹrù tó ń dúró. Ṣàyẹ̀wò kí o sì fìdímúlẹ̀ ní ìsàlẹ̀.",
+    "confirmPlan": "Fìdímúlẹ̀ Ètò",
+    "discard": "Kọ̀ sílẹ̀",
+    "noSuggestions": "AI kò lè ṣe ètò. Jọ̀wọ́ fi ọwọ́ yàn.",
+    "modal": {
+      "title": "Yan Ọ̀nà fún {{shipmentId}}",
+      "route": "Ọ̀nà:",
+      "selectVehicle": "Yan Ọkọ̀",
+      "chooseVehicle": "Yan ọkọ̀ tó wà sílẹ̀...",
+      "selectDriver": "Yan Awakọ̀",
+      "chooseDriver": "Yan awakọ̀ tó wà sílẹ̀..."
+    }
+  },
+  "disputeResolution": {
+    "title": "Ibùdó Ìyanjú Àríyànjiyàn",
+    "description": "Ṣàyẹ̀wò kí o sì yanjú àríyànjiyàn láàárín àwọn olùrajà àti àwọn olùtajà.",
+    "disputeId": "ID Àríyànjiyàn",
+    "orderId": "ID Àṣẹ",
+    "parties": "Àwọn Ẹgbẹ́ tí ó kan",
+    "reason": "Ìdí",
+    "reviewCase": "Ṣàyẹ̀wò Ẹjọ́",
+    "modal": {
+      "title": "Ṣàyẹ̀wò Àríyànjiyàn {{disputeId}}",
+      "partiesLabel": "Àwọn Ẹgbẹ́:",
+      "reasonLabel": "Ìdí fún Àríyànjiyàn:",
+      "dateFiledLabel": "Ọjọ́ tí a fi sílẹ̀:",
+      "currentStatusLabel": "Ipo Lọ́wọ́lọ́wọ́:",
+      "markInReview": "Sàmì sí 'Ní Abẹ́ Àyẹ̀wò'",
+      "markResolved": "Sàmì sí 'A ti Yanjú'",
+      "aiAnalysis": "Àtúpalẹ̀ AI",
+      "aiDescription": "Gba àkópọ̀ àti ìpinnu tí AI dábàá fún àríyànjiyàn yìí.",
+      "analyzeButton": "Ṣe àtúpalẹ̀ pẹ̀lú AI",
+      "summary": "Àkópọ̀",
+      "keyPoints": "Àwọn Kókó Pàtàkì",
+      "suggestedResolution": "Ìpinnu tí a Dábàá"
+    }
+  }
+}

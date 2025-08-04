@@ -1,0 +1,280 @@
+
+{
+  "common": {
+    "search": "Chọọ...",
+    "searchBy": "Chọọ site na {{field}}...",
+    "save": "Chekwaa",
+    "cancel": "Kagbuo",
+    "edit": "Dezie",
+    "delete": "Hichapụ",
+    "back": "Laghachi",
+    "next": "Ọzọ",
+    "submit": "Nyefee",
+    "close": "Mechie",
+    "actions": "Omume",
+    "status": "Ọnọdụ",
+    "details": "Nkọwa",
+    "all": "Ha niile",
+    "active": "Na-arụ ọrụ",
+    "inactive": "Anaghị arụ ọrụ",
+    "pending": "Na-echere",
+    "selectOption": "Họrọ nhọrọ...",
+    "noItemsFound": "Ahụghị ihe ọ bụla.",
+    "loading": "Na-ebudata...",
+    "thinking": "Na-eche echiche...",
+    "generating": "Na-emepụta...",
+    "viewDetails": "Lelee Nkọwa",
+    "noAction": "Enweghị omume dị",
+    "deleteConfirm": "Ị ji n'aka na ịchọrọ ihichapụ nke a? Omume a enweghị ike ịgbanwe.",
+    "justNow": "Ugbu a",
+    "print": "Bipụta",
+    "share": "Kekọrịta",
+    "startOver": "Malite Ọzọ",
+    "inStock": "na ngwaahịa",
+    "units": "nkeji",
+    "idLabel": "ID:",
+    "todayAt": "Taa, {{time}}",
+    "yesterdayAt": "Ụnyaahụ, {{time}}"
+  },
+  "nav": {
+    "mainMenu": "Nchịkọta Isi",
+    "menu": "Nchịkọta",
+    "Dashboard": "Dashboard",
+    "User Onboarding": "Ntinye Onye ọrụ",
+    "Chat": "Nkata",
+    "Profile": "Profaịlụ",
+    "Document Wizard": "Ọkachamara Akwụkwọ",
+    "Request Finance": "Rịọ Ego",
+    "Marketplace": "Ebe Ahịa",
+    "Training": "Ọzụzụ",
+    "Wallet": "Obere akpa",
+    "Product Management": "Nchịkwa Ngwaahịa",
+    "Order Management": "Nchịkwa Iwu",
+    "AI Product Recommendation": "Nchọpụta Ngwaahịa AI",
+    "Supplier Management": "Nchịkwa Ndị na-ebubata ngwaahịa",
+    "Order Placement": "Ntinye Iwu",
+    "Quality Control": "Njikwa Ogo",
+    "Request Inspection": "Rịọ Nnyocha",
+    "Contract Management": "Nchịkwa Nkwekọrịta",
+    "Shipment Management": "Nchịkwa Mbupu",
+    "Route Planning": "Nhazi ụzọ",
+    "Fleet Management": "Nchịkwa Ụgbọ mmiri",
+    "Logistics Documentation": "Akwụkwọ Ntinye",
+    "Communication": "Nkwurịta okwu",
+    "Pricing & Quotes": "Ọnụahịa & Nkwupụta",
+    "Insurance Management": "Nchịkwa Inshọransị",
+    "Customs Clearance": "Nkwụsị Kọstọm",
+    "Client Management": "Nchịkwa Ndị Ahịa",
+    "Commission Tracking": "Nsochi Kọmishọn",
+    "Training Access": "Ịnweta Ọzụzụ",
+    "Local Support": "Nkwado Obodo",
+    "Market Development": "Mmepe Ahịa",
+    "Basic Analytics": "Nnyocha Ndị Isi",
+    "User Management": "Nchịkwa Ndị ọrụ",
+    "Role Management": "Nchịkwa Ọrụ",
+    "System Configuration": "Nhazi Sistemu",
+    "Content Moderation": "Nchịkwa Ọdịnaya",
+    "Dispute Resolution": "Mkpezi esemokwu",
+    "Financial Oversight": "Nlekọta Ego",
+    "Analytics Access": "Ịnweta Nnyocha",
+    "Security Management": "Nchịkwa Nchebe",
+    "Compliance Monitoring": "Nlekota Nkwenye",
+    "System Maintenance": "Nlekọta Sistemu",
+    "Exporter": "Onye na-ebupụ",
+    "Buyer": "Onye zụrụ",
+    "Logistics": "Ntinye",
+    "Agent": "Onye nnọchiteanya",
+    "Admin": "Onye nchịkwa"
+  },
+  "header": {
+    "searchPlaceholder": "Chọọ...",
+    "role": "Ọrụ",
+    "logout": "Pụọ",
+    "languages": {
+        "en": "Bekee",
+        "fr": "French",
+        "sw": "Swahili",
+        "ar": "Arabic",
+        "pt": "Portuguese",
+        "ha": "Hausa",
+        "yo": "Yoruba",
+        "ig": "Igbo"
+    }
+  },
+  "login": {
+    "welcome": "Nnọọ na Platform DTFS",
+    "selectRole": "Họrọ ọrụ iji banye ma nyochaa platform",
+    "loginAs": "Banye dị ka"
+  },
+  "dashboard": {
+    "welcome": "Nnọọ ọzọ, {{name}}!",
+    "loggedInAs": "Ị banyere ugbu a dị ka:",
+    "quickActions": "Omume ngwa ngwa"
+  },
+  "aiAssistant": {
+    "title": "Nnọọ na DTFS!",
+    "subtitle": "Abụ m Ava, onye enyemaka AI gị.",
+    "placeholder": "Jụọ m gbasara ego azụmahịa...",
+    "quickActionsTitle": "Omume ngwa ngwa",
+    "sources": "Isi mmalite",
+    "quickActions": [
+      "Kedu ka m ga-esi tinye akwụkwọ maka ego azụmahịa?",
+      "Kọwaa usoro ịkwụ ụgwọ PAPSS",
+      "Enyemaka na nhazi obere akpa",
+      "Gịnị bụ tarifu mbupu kacha ọhụrụ na West Africa?",
+      "Kedu ka m ga-esi nyochaa azụmahịa m?",
+      "Jikọọ na ndị na-azụ ahịa"
+    ],
+    "errorMessage": "Ndo, enwere m nsogbu ijikọ ugbu a. Biko nwaa ọzọ ma emechaa."
+  },
+  "chat": {
+    "title": "Ozi",
+    "placeholder": "Pịnye ozi gị...",
+    "offline": "Anọghị n'ịntanetị",
+    "online": "N'ịntanetị",
+    "selectConversation": "Họrọ mkparịta ụka iji malite nkata",
+    "errorMessage": "Ndo, enweghị m ike ịza n'oge a.",
+    "generatingSuggestions": "Na-emepụta aro...",
+    "suggestions": "Aro"
+  },
+  "profile": {
+    "title": "Profaịlụ m",
+    "role": "Ọrụ:",
+    "badgesTitle": "Baajị Azụmahịa m",
+    "badgesDescription": "Ndị a bụ asambodo na mmezu gị enwetara na platform DTFS.",
+    "badges": {
+      "certified": "Asambodo dị njikere mbupụ",
+      "financeApproved": "Ego akwadoro",
+      "crossBorder": "Onye na-ere ahịa gafere ókè",
+      "compliant": "AfCFTA kwadoro",
+      "topSeller": "Onye na-ere ahịa kacha elu",
+      "verified": "Platform enyochala"
+    },
+    "noBadges": "Ị nwetabeghị baajị ọ bụla. Nọgide na-azụ ahịa iji mepee mmezu!",
+    "summaryTitle": "Nchịkọta Profaịlụ AI",
+    "summaryDescription": "Mepụta nchịkọta ọkachamara nke profaịlụ gị na mmezu gị.",
+    "generateSummary": "Mepụta Nchịkọta",
+    "summaryError": "Ndo, enweghị m ike ịmepụta nchịkọta ugbu a. Biko nwaa ọzọ ma emechaa."
+  },
+  "maintenance": {
+    "title": "N'okpuru Nlekọta",
+    "description": "Platform a na-enwe nlekọta ahaziri ahazi ugbu a. Anyị na-arịọ mgbaghara maka nsogbu ọ bụla ma anyị ga-alọghachi n'ịntanetị n'oge na-adịghị anya."
+  },
+  "docWizard": {
+    "pageTitle": "Mepụta Akwụkwọ Azụmahịa",
+    "pageDescription": "Mepụta akwụkwọ azụmahịa ọkachamara ngwa ngwa site na iji ọkachamara anyị nwere ọgụgụ isi",
+    "wizardTitle": "Ọkachamara Akwụkwọ",
+    "chooseTemplate": "Họrọ Template Akwụkwọ",
+    "fillInfo": "Dejupụta Ozi",
+    "reviewAndGenerate": "Nyochaa & Mepụta",
+    "searchPlaceholder": "Chọọ templates...",
+    "allCategories": "Ụdị niile",
+    "tradeFinance": "Ego Azụmahịa",
+    "shipping": "Mbupu",
+    "legal": "Iwu",
+    "commercial": "Azụmahịa",
+    "progress": "Ọganihu",
+    "generateButton": "Mepụta Akwụkwọ",
+    "recentDocs": "Akwụkwọ ndị na-adịbeghị anya",
+    "templates": {
+      "commercial-invoice": {
+        "title": "Akwụkwọ ọnụahịa azụmahịa",
+        "description": "Mepụta akwụkwọ ọnụahịa ọkachamara maka azụmahịa mba ụwa"
+      },
+      "letter-of-credit": {
+        "title": "Ngwa akwụkwọ ozi kredit",
+        "description": "Tinye akwụkwọ maka akwụkwọ ozi kredit maka ịkwụ ụgwọ mba ụwa echekwara"
+      },
+      "packing-list": {
+        "title": "Ndepụta nkwakọ ngwaahịa",
+        "description": "Mepụta ndepụta nkwakọ ngwaahịa zuru ezu maka akwụkwọ mbupu"
+      },
+      "export-license": {
+        "title": "Ngwa ikikere mbupụ",
+        "description": "Tinye akwụkwọ maka ikikere mbupụ maka ngwaahịa a na-achịkwa"
+      },
+      "trade-contract": {
+        "title": "Nkwekọrịta Azụmahịa",
+        "description": "Mepụta nkwekọrịta azụmahịa zuru ezu n'etiti ndị otu"
+      }
+    }
+  },
+  "marketplace": {
+    "pageTitle": "Chọpụta Ngwaahịa Africa",
+    "pageDescription": "Jikọọ na ndị na-ebupụ enyochala ma chọpụta ngwaahịa dị mma si n'ofe kọntinent Africa",
+    "title": "Ebe Ahịa AfCFTA",
+    "searchPlaceholder": "Chọọ 'cashew nuts' ma ọ bụ 'kenya'...",
+    "sortBy": "Hazie site na: Nke kacha ọhụrụ",
+    "showingProducts": "Na-egosi ngwaahịa {{count}}",
+    "contactSeller": "Kpọtụrụ Onye na-ere ahịa",
+    "verifiedSeller": "Onye na-ere ahịa enyochala"
+  },
+  "productManagement": {
+    "toast": {
+      "saveSuccessTitle": "Echekwarala Ngwaahịa",
+      "saveSuccessDescription": "Echekwarala ngwaahịa '{{name}}' nke ọma.",
+      "deleteSuccessTitle": "Ehichapụla Ngwaahịa",
+      "deleteSuccessDescription": "Ehichapụla ngwaahịa '{{name}}'."
+    }
+  },
+  "orderManagement": {
+    "statuses": {
+      "Pending": "Na-echere",
+      "Processing": "Na-arụ ọrụ",
+      "Shipped": "Ebupuola",
+      "Delivered": "Ebugara"
+    },
+    "toast": {
+      "statusChangeTitle": "Emelitela Ọnọdụ Iwu",
+      "statusChangeDescription": "Ebugharịla iwu {{id}} gaa na '{{status}}'."
+    }
+  },
+  "routePlanning": {
+    "title": "Nhazi ụzọ",
+    "description": "Kenye ndị ọkwọ ụgbọala na ụgbọala dị maka mbupu ndị na-echere.",
+    "awaitingRoute": "Na-echere Nkenye ụzọ",
+    "activeRoutes": "Ụzọ Ndị Na-arụ ọrụ",
+    "noAwaiting": "Enweghị mbupu na-echere ụzọ.",
+    "noAwaitingAfterAI": "AI enyela mbupu niile na-echere.",
+    "assignRoute": "Kenye ụzọ",
+    "optimizeWithAI": "Jiri AI kwalite",
+    "optimizing": "Na-akwalite...",
+    "aiSuggestedPlan": "Atụmatụ AI tụrụ aro",
+    "aiPlanDescription": "AI emepụtala atụmatụ kacha mma maka mbupu ndị na-echere. Nyochaa ma kwado n'okpuru.",
+    "confirmPlan": "Kwado Atụmatụ",
+    "discard": "Tụfuo",
+    "noSuggestions": "AI enweghị ike ịmepụta atụmatụ. Biko kenye aka.",
+    "modal": {
+      "title": "Kenye ụzọ maka {{shipmentId}}",
+      "route": "Ụzọ:",
+      "selectVehicle": "Họrọ Ụgbọala",
+      "chooseVehicle": "Họrọ ụgbọala dị...",
+      "selectDriver": "Họrọ Onye ọkwọ ụgbọala",
+      "chooseDriver": "Họrọ onye ọkwọ ụgbọala dị..."
+    }
+  },
+  "disputeResolution": {
+    "title": "Ebe Mkpezi esemokwu",
+    "description": "Nyochaa ma dozie esemokwu dị n'etiti ndị na-azụ ahịa na ndị na-ere ahịa.",
+    "disputeId": "ID esemokwu",
+    "orderId": "ID Iwu",
+    "parties": "Ndị metụtara",
+    "reason": "Ihe kpatara ya",
+    "reviewCase": "Nyochaa Okwu",
+    "modal": {
+        "title": "Nyochaa esemokwu {{disputeId}}",
+        "partiesLabel": "Ndị otu:",
+        "reasonLabel": "Ihe kpatara esemokwu:",
+        "dateFiledLabel": "Ụbọchị etinyere:",
+        "currentStatusLabel": "Ọnọdụ dị ugbu a:",
+        "markInReview": "Kanye dị ka Na Nnyocha",
+        "markResolved": "Kanye dị ka Edoziri",
+        "aiAnalysis": "Nnyocha AI",
+        "aiDescription": "Nweta nchịkọta na mkpebi a tụrụ aro site n'aka AI maka esemokwu a.",
+        "analyzeButton": "Jiri AI nyochaa",
+        "summary": "Nchịkọta",
+        "keyPoints": "Isi Okwu",
+        "suggestedResolution": "Mkpebi a tụrụ aro"
+    }
+  }
+}

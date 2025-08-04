@@ -1,0 +1,9 @@
+{
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "name": "DTFS - Digital Trade Finance System",
+  "description": "",
+  "prompt": ""
+}

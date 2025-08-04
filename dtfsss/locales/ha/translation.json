@@ -1,0 +1,245 @@
+
+{
+  "common": {
+    "search": "Nema...",
+    "searchBy": "Nema da {{field}}...",
+    "save": "Adana",
+    "cancel": "Soke",
+    "edit": "Gyara",
+    "delete": "Goge",
+    "back": "Baya",
+    "next": "Gaba",
+    "submit": "Mika",
+    "close": "Rufe",
+    "actions": "Ayyuka",
+    "status": "Hali",
+    "details": "Cikakken Bayani",
+    "all": "Duka",
+    "active": "A kunne",
+    "inactive": "A kashe",
+    "pending": "Ana jira",
+    "selectOption": "Zaɓi wani zaɓi...",
+    "noItemsFound": "Ba a sami komai ba.",
+    "loading": "Ana lodawa...",
+    "thinking": "Ana tunani...",
+    "generating": "Ana samarwa...",
+    "viewDetails": "Duba Cikakken Bayani",
+    "noAction": "Babu wani aiki",
+    "deleteConfirm": "Ka tabbata kana son goge wannan? Ba za a iya dawo da wannan aikin ba.",
+    "justNow": "Yanzu nan",
+    "print": "Buga",
+    "share": "Raba",
+    "startOver": "Fara Daga Farko",
+    "inStock": "a hannu",
+    "units": "guda",
+    "idLabel": "ID:",
+    "todayAt": "Yau, {{time}}",
+    "yesterdayAt": "Jiya, {{time}}"
+  },
+  "nav": {
+    "mainMenu": "Babban Menu",
+    "menu": "Menu",
+    "Dashboard": "Dashboard",
+    "User Onboarding": "Shigar da Mai Amfani",
+    "Chat": "Hira",
+    "Profile": "Bayanan Kai",
+    "Document Wizard": "Mayen Takardu",
+    "Request Finance": "Neman Kudi",
+    "Marketplace": "Kasuwa",
+    "Training": "Horarwa",
+    "Wallet": "Jaka",
+    "Product Management": "Gudanar da Samfura",
+    "Order Management": "Gudanar da Oda",
+    "AI Product Recommendation": "Gano Samfura da AI",
+    "Supplier Management": "Gudanar da Masu Sayarwa",
+    "Order Placement": "Sanya Oda",
+    "Quality Control": "Kula da Inganci",
+    "Request Inspection": "Neman Bincike",
+    "Contract Management": "Gudanar da Kwangila",
+    "Shipment Management": "Gudanar da jigilar kaya",
+    "Route Planning": "Shirya Hanyar",
+    "Fleet Management": "Gudanar da Jiragen Ruwa",
+    "Logistics Documentation": "Takardun Kayayyaki",
+    "Communication": "Sadarwa",
+    "Pricing & Quotes": "Farashi & Bayani",
+    "Insurance Management": "Gudanar da Inshora",
+    "Customs Clearance": "Sharewar Kwastam",
+    "Client Management": "Gudanar da Abokan Ciniki",
+    "Commission Tracking": "Bibiyar Kwamishina",
+    "Training Access": "Samun Horarwa",
+    "Local Support": "Taimakon Gida",
+    "Market Development": "Ci gaban Kasuwa",
+    "Basic Analytics": "Bincike na Asali",
+    "User Management": "Gudanar da Masu Amfani",
+    "Role Management": "Gudanar da Matsayi",
+    "System Configuration": "Saitin Tsarin",
+    "Content Moderation": "Daidaita Abun ciki",
+    "Dispute Resolution": "Warware Rikici",
+    "Financial Oversight": "Kula da Kudi",
+    "Analytics Access": "Samun Bincike",
+    "Security Management": "Gudanar da Tsaro",
+    "Compliance Monitoring": "Kula da Biyayya",
+    "System Maintenance": "Gyaran Tsarin",
+    "Exporter": "Mai Fitarwa",
+    "Buyer": "Mai Siya",
+    "Logistics": "Kayayyaki",
+    "Agent": "Wakili",
+    "Admin": "Mai Gudanarwa"
+  },
+  "header": {
+    "searchPlaceholder": "Nemi samfura, ododi, masu amfani...",
+    "role": "Matsayi",
+    "logout": "Fita",
+    "languages": {
+        "en": "Turanci",
+        "fr": "Faransanci",
+        "sw": "Swahili",
+        "ar": "Larabci",
+        "pt": "Harshen Portugal",
+        "ha": "Hausa",
+        "yo": "Yarbanci",
+        "ig": "Igbo"
+    }
+  },
+  "notifications": {
+    "title": "Sanarwa",
+    "markAllRead": "Alama duk a matsayin an karanta",
+    "noNotifications": "Baka da wata sabuwar sanarwa.",
+    "viewAll": "Duba duk sanarwa",
+    "dynamic": {
+      "newOffer": {
+        "title": "Sabuwar Tayi daga Amina Imports",
+        "description": "An karɓi sabuwar tayi don 'Korosho na Organic'."
+      },
+      "shipmentDelayed": {
+        "title": "An Jinkirta Jigilar kaya",
+        "description": "An jinkirta jigilar kaya SHP-AB12. Sabuwar ETA: 2024-06-28."
+      },
+      "fundsInEscrow": {
+        "title": "Kuɗi a cikin Escrow",
+        "description": "Mai siye ya ba da kuɗin escrow don oda TRD-2024-003."
+      },
+      "disputeOpened": {
+        "title": "An Buɗe Rikici",
+        "description": "An buɗe rikici don oda TRD-2024-002."
+      }
+    }
+  },
+  "search": {
+    "resultsFor": "Sakamakon \"{{query}}\"",
+    "noResults": "Ba a sami sakamako ba",
+    "categories": {
+      "products": "Samfura",
+      "orders": "Ododi",
+      "users": "Masu amfani",
+      "shipments": "Jigilar kaya"
+    }
+  },
+  "login": {
+    "welcome": "Barka da zuwa Dandalin DTFS",
+    "selectRole": "Zaɓi matsayi don shiga da bincika dandalin",
+    "loginAs": "Shiga a matsayin"
+  },
+  "dashboard": {
+    "welcome": "Barka da dawowa, {{name}}!",
+    "loggedInAs": "A halin yanzu ka shiga a matsayin:",
+    "quickActions": "Ayyuka Masu Sauri"
+  },
+  "aiAssistant": {
+    "title": "Barka da zuwa DTFS!",
+    "subtitle": "Ni Ava, mataimakin AI naka.",
+    "placeholder": "Tambaye ni game da kuɗin ciniki...",
+    "quickActionsTitle": "Ayyuka masu sauri",
+    "sources": "Majiya",
+    "quickActions": [
+      "Ta yaya zan nemi kuɗin ciniki?",
+      "Yi bayanin tsarin biyan kuɗi na PAPSS",
+      "Taimako game da saitin jaka",
+      "Menene sabbin harajin jigilar kaya a Yammacin Afirka?",
+      "Yadda za a tabbatar da kasuwanci na?",
+      "Haɗa da masu siya"
+    ],
+    "errorMessage": "Yi haƙuri, ina fuskantar matsalar haɗawa a yanzu. Da fatan za a sake gwadawa anjima."
+  },
+  "chat": {
+    "title": "Saƙonni",
+    "placeholder": "Rubuta saƙonka...",
+    "offline": "Ba a kan layi ba",
+    "online": "A kan layi",
+    "selectConversation": "Zaɓi hira don fara hira",
+    "errorMessage": "Yi haƙuri, ba zan iya amsawa ba a yanzu.",
+    "generatingSuggestions": "Ana samar da shawarwari...",
+    "suggestions": "Shawarwari"
+  },
+  "profile": {
+    "title": "Bayanan Kai Na",
+    "role": "Matsayi:",
+    "badgesTitle": "Bajojin Ciniki Na",
+    "badgesDescription": "Waɗannan sune takaddun shaidarka da nasarorinka da ka samu a dandalin DTFS.",
+    "badges": {
+      "certified": "An Tabbatar da Shirye-shiryen Fitarwa",
+      "financeApproved": "An Amince da Kudi",
+      "crossBorder": "Mai Sayarwa Tsakanin Ƙasashe",
+      "compliant": "Mai Biyayya da AfCFTA",
+      "topSeller": "Babban Mai Sayarwa",
+      "verified": "An Tabbatar da Dandalin"
+    },
+    "noBadges": "Har yanzu ba ka sami wata bajo ba. Ci gaba da kasuwanci don buɗe nasarori!",
+    "summaryTitle": "Takaitaccen Bayanan Kai na AI",
+    "summaryDescription": "Samar da takaitaccen bayani na ƙwararru game da bayanan ka da nasarorinka.",
+    "generateSummary": "Samar da Takaitawa",
+    "summaryError": "Yi haƙuri, ban iya samar da takaitawa ba a yanzu. Da fatan za a sake gwadawa anjima."
+  },
+  "maintenance": {
+    "title": "Ana Gyara",
+    "description": "A halin yanzu ana yin gyaran da aka tsara a dandalin. Muna neman afuwa kan duk wata damuwa da za a samu kuma za mu dawo kan layi nan ba da daɗewa ba."
+  },
+  "routePlanning": {
+    "title": "Shirya Hanyar",
+    "description": "Sanya direbobi da motoci masu samuwa ga jigilar da ke jiran.",
+    "awaitingRoute": "Ana Jiran Sanya Hanyar",
+    "activeRoutes": "Hanyoyi Masu Aiki",
+    "noAwaiting": "Babu jigilar da ke jiran hanya.",
+    "noAwaitingAfterAI": "An sanya dukkan jigilar da ke jiran ta hanyar AI.",
+    "assignRoute": "Sanya Hanyar",
+    "optimizeWithAI": "Inganta da AI",
+    "optimizing": "Ana ingantawa...",
+    "aiSuggestedPlan": "Shirin da AI ta ba da shawara",
+    "aiPlanDescription": "AI ta samar da ingantaccen shiri don jigilar da ke jiran. Duba kuma tabbatar a ƙasa.",
+    "confirmPlan": "Tabbatar da Shirin",
+    "discard": "Watsar",
+    "noSuggestions": "AI ba ta iya samar da shiri ba. Da fatan za a sanya da hannu.",
+    "modal": {
+      "title": "Sanya Hanyar don {{shipmentId}}",
+      "route": "Hanyar:",
+      "selectVehicle": "Zaɓi Mota",
+      "chooseVehicle": "Zaɓi mota mai samuwa...",
+      "selectDriver": "Zaɓi Direba",
+      "chooseDriver": "Zaɓi direba mai samuwa..."
+    }
+  },
+  "disputeResolution": {
+    "title": "Cibiyar Warware Rikici",
+    "description": "Duba da sasanta rikice-rikice tsakanin masu siye da masu sayarwa.",
+    "disputeId": "ID na Rikici",
+    "orderId": "ID na Oda",
+    "parties": "Bangaren da Abin ya Shafa",
+    "reason": "Dalili",
+    "reviewCase": "Duba Shari'ar",
+    "modal": {
+        "title": "Duba Rikici {{disputeId}}",
+        "partiesLabel": "Bangare:",
+        "reasonLabel": "Dalilin Rikici:",
+        "dateFiledLabel": "Ranar da aka Shigar:",
+        "currentStatusLabel": "Hali na Yanzu:",
+        "markInReview": "Alama a matsayin Ana Bincike",
+        "markResolved": "Alama a matsayin An Warware",
+        "aiAnalysis": "Binciken AI",
+        "aiDescription": "Samu takaitaccen bayani da shawarar warwarewa ta AI don wannan rikici.",
+        "analyzeButton": "Bincika da AI",
+        "summary": "Takaitawa",
+        "keyPoints": "Mabuɗan Mahawara",
+        "suggestedResolution": "Shawarar Warwarewa"
+    }
+  }
+}

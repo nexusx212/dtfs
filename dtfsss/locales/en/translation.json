@@ -1,0 +1,1119 @@
+
+{
+  "common": {
+    "search": "Search...",
+    "searchBy": "Search by {{field}}...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "close": "Close",
+    "actions": "Actions",
+    "status": "Status",
+    "details": "Details",
+    "all": "All",
+    "active": "Active",
+    "inactive": "Inactive",
+    "pending": "Pending",
+    "selectOption": "Select an option...",
+    "noItemsFound": "No items found.",
+    "loading": "Loading...",
+    "thinking": "Thinking...",
+    "generating": "Generating...",
+    "viewDetails": "View Details",
+    "noAction": "No actions available",
+    "deleteConfirm": "Are you sure you want to delete this? This action cannot be undone.",
+    "justNow": "Just now",
+    "print": "Print",
+    "share": "Share",
+    "startOver": "Start Over",
+    "inStock": "in stock",
+    "units": "units",
+    "idLabel": "ID:",
+    "todayAt": "Today, {{time}}",
+    "yesterdayAt": "Yesterday, {{time}}"
+  },
+  "nav": {
+    "mainMenu": "Main Menu",
+    "menu": "Menu",
+    "Dashboard": "Dashboard",
+    "User Onboarding": "User Onboarding",
+    "Chat": "Chat",
+    "Profile": "Profile",
+    "Document Wizard": "Document Wizard",
+    "Request Finance": "Request Finance",
+    "Marketplace": "Marketplace",
+    "Training": "Training",
+    "Wallet": "Wallet",
+    "Product Management": "Product Management",
+    "Order Management": "Order Management",
+    "AI Product Recommendation": "AI Product Discovery",
+    "Supplier Management": "Supplier Management",
+    "Order Placement": "Order Placement",
+    "Quality Control": "Quality Control",
+    "Request Inspection": "Request Inspection",
+    "Contract Management": "Contract Management",
+    "Shipment Management": "Shipment Management",
+    "Route Planning": "Route Planning",
+    "Fleet Management": "Fleet Management",
+    "Logistics Documentation": "Logistics Documentation",
+    "Communication": "Communication",
+    "Pricing & Quotes": "Pricing & Quotes",
+    "Insurance Management": "Insurance Management",
+    "Customs Clearance": "Customs Clearance",
+    "Client Management": "Client Management",
+    "Commission Tracking": "Commission Tracking",
+    "Training Access": "Training Access",
+    "Local Support": "Local Support",
+    "Market Development": "Market Development",
+    "Basic Analytics": "Basic Analytics",
+    "User Management": "User Management",
+    "Role Management": "Role Management",
+    "System Configuration": "System Configuration",
+    "Content Moderation": "Content Moderation",
+    "Dispute Resolution": "Dispute Resolution",
+    "Financial Oversight": "Financial Oversight",
+    "Analytics Access": "Analytics Access",
+    "Security Management": "Security Management",
+    "Compliance Monitoring": "Compliance Monitoring",
+    "System Maintenance": "System Maintenance",
+    "Exporter": "Exporter",
+    "Buyer": "Buyer",
+    "Logistics": "Logistics",
+    "Agent": "Agent",
+    "Admin": "Admin"
+  },
+  "header": {
+    "searchPlaceholder": "Search products, orders, users...",
+    "role": "Role",
+    "logout": "Logout",
+    "languages": {
+        "en": "English",
+        "fr": "French",
+        "sw": "Swahili",
+        "ar": "Arabic",
+        "pt": "Portuguese",
+        "ha": "Hausa",
+        "yo": "Yoruba",
+        "ig": "Igbo"
+    }
+  },
+   "notifications": {
+    "title": "Notifications",
+    "markAllRead": "Mark all as read",
+    "noNotifications": "You have no new notifications.",
+    "viewAll": "View all notifications",
+    "dynamic": {
+      "newOffer": {
+        "title": "New Offer from Amina Imports",
+        "description": "Received a new offer for 'Organic Cashew Nuts'."
+      },
+      "shipmentDelayed": {
+        "title": "Shipment Delayed",
+        "description": "Shipment SHP-AB12 is delayed. New ETA: 2024-06-28."
+      },
+      "fundsInEscrow": {
+        "title": "Funds in Escrow",
+        "description": "Buyer has funded the escrow for order TRD-2024-003."
+      },
+      "disputeOpened": {
+        "title": "Dispute Opened",
+        "description": "A dispute has been opened for order TRD-2024-002."
+      }
+    }
+  },
+  "search": {
+    "resultsFor": "Results for \"{{query}}\"",
+    "noResults": "No results found",
+    "categories": {
+        "products": "Products",
+        "orders": "Orders",
+        "users": "Users",
+        "shipments": "Shipments"
+    }
+  },
+  "login": {
+    "welcome": "Welcome to DTFS Platform",
+    "selectRole": "Select a role to sign in and explore the platform",
+    "loginAs": "Log in as"
+  },
+  "dashboard": {
+    "welcome": "Welcome back, {{name}}!",
+    "loggedInAs": "You are currently logged in as:",
+    "quickActions": "Quick Actions",
+    "exporter": {
+      "title": "Exporter Dashboard",
+      "widgets": {
+        "activeListings": {
+          "title": "Active Listings",
+          "description": "You have {{count}} products live on the marketplace."
+        },
+        "pendingOrders": {
+          "title": "Pending Orders",
+          "description": "{{count}} orders require your attention."
+        },
+        "monthlyRevenue": {
+          "title": "Monthly Revenue",
+          "description": "{{amount}} earned this month so far."
+        },
+        "newMessages": {
+          "title": "Buyer Messages",
+          "description": "You have {{count}} unread messages."
+        }
+      },
+      "quickActions": {
+        "addProduct": "Add Product",
+        "viewOrders": "View Orders",
+        "requestFinance": "Request Finance",
+        "createDocument": "Create Document",
+        "checkWallet": "Check Wallet",
+        "openChat": "Open Chat"
+      },
+      "visibleProducts": {
+        "title": "Visible Products on Marketplace",
+        "noProductsTitle": "No Products on Marketplace",
+        "noProductsDescription": "You have no products currently visible on the marketplace. Go to Product Management to activate them.",
+        "visibleToggle": "Visible",
+        "toggleAriaLabel": "Toggle visibility for {{name}}",
+        "addNewProduct": "Add New Product"
+      }
+    },
+    "buyer": {
+      "title": "Buyer Dashboard",
+      "widgets": {
+        "activeOrders": { "title": "Active Orders", "description": "{{count}} orders currently in progress." },
+        "pendingInspections": { "title": "Pending Inspections", "description": "{{count}} shipments require quality checks." },
+        "trustedSuppliers": { "title": "Trusted Suppliers", "description": "Manage your {{count}} preferred suppliers." },
+        "inEscrow": { "title": "In Escrow", "description": "{{amount}} secured in escrow." }
+      },
+      "quickActions": {
+        "discoverProducts": "Discover Products",
+        "placeOrder": "Place an Order",
+        "manageSuppliers": "Manage Suppliers",
+        "requestInspection": "Request Inspection",
+        "viewContracts": "View Contracts",
+        "openChat": "Open Chat"
+      }
+    },
+    "logistics": {
+      "title": "Logistics Dashboard",
+      "widgets": {
+        "inTransit": { "title": "Shipments In-Transit", "description": "{{count}} shipments currently on the move." },
+        "pendingPickup": { "title": "Pending Pickups", "description": "{{count}} shipments are ready for pickup." },
+        "availableVehicles": { "title": "Available Vehicles", "description": "{{count}} vehicles are available for routes." },
+        "documentation": { "title": "Awaiting Docs", "description": "{{count}} documents are pending." }
+      },
+      "quickActions": {
+        "manageShipments": "Manage Shipments",
+        "planRoute": "Plan Route",
+        "fleet": "Manage Fleet",
+        "quotes": "Pricing/Quotes",
+        "customs": "Customs",
+        "chat": "Communication"
+      }
+    },
+    "agent": {
+      "title": "Agent Dashboard",
+      "widgets": {
+        "activeClients": { "title": "Active Clients", "description": "{{count}} active clients in your portfolio." },
+        "pendingCommissions": { "title": "Pending Commission", "description": "{{amount}} in unpaid commissions." },
+        "openTickets": { "title": "Support Tickets", "description": "{{count}} open tickets need your attention." },
+        "newLeads": { "title": "New Leads", "description": "{{count}} new leads generated this month." }
+      },
+      "quickActions": {
+        "onboardClient": "Onboard Client",
+        "manageClients": "Manage Clients",
+        "trackCommissions": "Track Commissions",
+        "provideSupport": "Provide Support",
+        "findOpportunities": "Find Opportunities",
+        "viewAnalytics": "View Analytics"
+      }
+    },
+    "admin": {
+      "title": "Admin Dashboard",
+      "widgets": {
+        "totalUsers": { "title": "Total Users", "description": "{{count}} active users on the platform." },
+        "openDisputes": { "title": "Open Disputes", "description": "{{count}} open disputes require attention." },
+        "pendingContent": { "title": "Content Queue", "description": "{{count}} items pending moderation." },
+        "systemStatus": { "title": "System Status", "description": "All systems are operational." }
+      },
+      "quickActions": {
+        "manageUsers": "Manage Users",
+        "manageRoles": "Manage Roles",
+        "resolveDisputes": "Resolve Disputes",
+        "systemConfig": "System Config",
+        "security": "Security",
+        "maintenance": "Maintenance"
+      }
+    }
+  },
+  "aiAssistant": {
+    "title": "Welcome to DTFS!",
+    "subtitle": "I'm Ava, your AI assistant.",
+    "placeholder": "Ask me about trade finance...",
+    "quickActionsTitle": "Quick actions",
+    "sources": "Sources",
+    "quickActions": [
+      "How do I apply for trade finance?",
+      "Explain PAPSS payment system",
+      "Help with wallet setup",
+      "What are the latest shipping tariffs in West Africa?",
+      "How to verify my business?",
+      "Connect with buyers"
+    ],
+    "errorMessage": "Sorry, I'm having trouble connecting right now. Please try again later."
+  },
+  "chat": {
+    "title": "Messages",
+    "placeholder": "Type your message...",
+    "offline": "Offline",
+    "online": "Online",
+    "selectConversation": "Select a conversation to start chatting",
+    "errorMessage": "Sorry, I am unable to respond at the moment.",
+    "videoCall": "Video Call",
+    "recording": "Recording...",
+    "videoCallInProgress": "Video call in progress...",
+    "generatingSuggestions": "Generating suggestions...",
+    "suggestions": "Suggestions"
+  },
+  "profile": {
+    "title": "My Profile",
+    "role": "Role:",
+    "badgesTitle": "My Trade Badges",
+    "badgesDescription": "These are your earned certifications and achievements on the DTFS platform.",
+    "badges": {
+      "certified": "Certified Export-Ready",
+      "financeApproved": "Finance Approved",
+      "crossBorder": "Cross-Border Seller",
+      "compliant": "AfCFTA Compliant",
+      "topSeller": "Top Seller",
+      "verified": "Platform Verified"
+    },
+    "noBadges": "You haven't earned any badges yet. Keep trading to unlock achievements!",
+    "summaryTitle": "AI Profile Summary",
+    "summaryDescription": "Generate a professional summary of your profile and achievements.",
+    "generateSummary": "Generate Summary",
+    "summaryError": "Sorry, I couldn't generate a summary right now. Please try again later."
+  },
+  "maintenance": {
+    "title": "Under Maintenance",
+    "description": "The platform is currently undergoing scheduled maintenance. We apologize for any inconvenience and will be back online shortly."
+  },
+  "docWizard": {
+    "pageTitle": "Generate Trade Documents",
+    "pageDescription": "Create professional trade documents quickly with our intelligent wizard",
+    "wizardTitle": "Document Wizard",
+    "chooseTemplate": "Choose Document Template",
+    "fillInfo": "Fill Information",
+    "reviewAndGenerate": "Review & Generate",
+    "changeTemplate": "Change Template",
+    "popularity": "Popularity",
+    "generateButton": "Generate Document",
+    "minutes": "{{count}} minutes",
+    "templates": {
+      "invoice": {
+        "title": "Invoice",
+        "description": "Generate a professional invoice for your sales, based on a standard template."
+      },
+      "commercial-invoice": {
+        "title": "Commercial Invoice",
+        "description": "Create professional invoices for international trade transactions"
+      },
+      "letter-of-credit": {
+        "title": "Letter of Credit Application",
+        "description": "Apply for letter of credit for secure international payments"
+      },
+      "packing-list": {
+        "title": "Packing List",
+        "description": "Generate detailed packing list for shipment documentation"
+      },
+      "export-license": {
+        "title": "Export License Application",
+        "description": "Apply for export license for regulated goods"
+      },
+      "trade-contract": {
+        "title": "Trade Contract Agreement",
+        "description": "Create comprehensive trade agreements between parties"
+      }
+    },
+    "sections": {
+      "company": "Company", "invoiceInfo": "Invoice Info", "billTo": "Bill To", "shipTo": "Ship To", "details": "Details",
+      "summary": "Summary", "footer": "Footer", "shipperExporter": "Shipper/Exporter", "consignee": "Consignee",
+      "shippingInfo": "Shipping Info", "productDetails": "Product Details", "declaration": "Declaration", "applicant": "Applicant",
+      "beneficiary": "Beneficiary", "issuingBank": "Issuing Bank", "advisingBank": "Advising Bank",
+      "creditDetails": "Credit Details", "documentRequirements": "Document Requirements", "shipper": "Shipper",
+      "shipmentDetails": "Shipment Details", "packageSummary": "Package Summary", "applicantInfo": "Applicant Info",
+      "productInfo": "Product Info", "destinationInfo": "Destination Info", "endUserInfo": "End-User Info", "parties": "Parties",
+      "goods": "Goods", "payment": "Payment", "delivery": "Delivery", "clauses": "Clauses"
+    },
+    "fields": {
+      "companyName": "Company Name", "companySlogan": "Company Slogan", "companyAddress": "Company Street Address",
+      "companyCity": "Company City, ST ZIP", "companyPhone": "Company Phone", "companyFax": "Company Fax",
+      "invoiceNumber": "Invoice #", "date": "Date", "toName": "To: Recipient Name", "toCompany": "To: Company Name",
+      "toAddress": "To: Street Address", "toCity": "To: City, ST ZIP", "toPhone": "To: Phone",
+      "shipToName": "Ship To: Recipient Name", "shipToCompany": "Ship To: Company Name", "shipToAddress": "Ship To: Street Address",
+      "shipToCity": "Ship To: City, ST ZIP", "shipToPhone": "Ship To: Phone", "salesperson": "Salesperson",
+      "poNumber": "P.O. Number", "requisitioner": "Requisitioner", "shippedVia": "Shipped Via", "fobPoint": "F.O.B. Point",
+      "lineItems": "Line Items", "subtotal": "Subtotal", "salesTax": "Sales Tax", "shippingHandling": "Shipping & Handling",
+      "totalDue": "Total Due", "comments": "Comments or Special Instructions", "contactInfo": "Questions Contact Info",
+      "shipperName": "Shipper/Exporter Name", "shipperAddress": "Shipper Address", "consigneeName": "Consignee Name",
+      "consigneeAddress": "Consignee Address", "invoiceDate": "Invoice Date", "orderNumber": "Order #",
+      "termsOfSale": "Terms of Sale (Incoterms)", "reasonForExport": "Reason for Export", "lineItemsCommercial": "Line Items",
+      "freightCharges": "Freight Charges", "insurance": "Insurance", "totalAmount": "Total Amount", "declaration": "Declaration Statement",
+      "applicantName": "Applicant Name", "applicantAddress": "Applicant Address", "beneficiaryName": "Beneficiary Name",
+      "beneficiaryAddress": "Beneficiary Address", "issuingBank": "Issuing Bank Name", "advisingBank": "Advising Bank Name",
+      "creditAmount": "Credit Amount", "currency": "Currency", "expiryDate": "Expiry Date", "goodsDescription": "Description of Goods",
+      "requiredDocs": "Required Documents", "dateOfShipment": "Date of Shipment", "packageDetails": "Package Details",
+      "totalPackages": "Total Number of Packages", "totalNetWeight": "Total Net Weight (kg)", "totalGrossWeight": "Total Gross Weight (kg)",
+      "productDescription": "Detailed Product Description", "hsCode": "HS Code", "quantity": "Quantity",
+      "destinationCountry": "Country of Final Destination", "endUserName": "End-User Name", "endUserAddress": "End-User Address",
+      "sellerName": "Seller Name & Address", "buyerName": "Buyer Name & Address", "qualitySpecs": "Quality Specifications",
+      "price": "Price (per unit and total)", "paymentTerms": "Payment Terms", "deliveryTerms": "Delivery Terms (Incoterms)",
+      "shipmentDate": "Latest Shipment Date", "governingLaw": "Governing Law and Jurisdiction"
+    },
+    "placeholders": {
+        "companyName": "Your Company Inc.",
+        "companySlogan": "Your Company Slogan",
+        "lineItemsInvoice": "Enter each item on a new line: Quantity, Description, Unit Price, Total. e.g., 10, Cocoa Beans, 150.00, 1500.00",
+        "contactInfo": "Name, phone, email",
+        "reasonForExport": "e.g., Commercial Sale, Sample",
+        "lineItemsCommercial": "Description, HS Code, Country of Origin, Qty, Unit Price, Total\ne.g., Organic Cashews, 0801.32, Ghana, 500, 8.50, 4250.00",
+        "declaration": "I declare all the information contained in this invoice to be true and correct.",
+        "requiredDocs": "e.g., 3/3 Original Bill of Lading, Signed Commercial Invoice, Certificate of Origin...",
+        "packageDetails": "Package #, Description, Qty, Net Wt(kg), Gross Wt(kg), Measurement(CBM)\ne.g., 1, Cocoa Beans, 50 bags, 2500, 2550, 3.5",
+        "paymentTerms": "e.g., Letter of Credit, 30% advance"
+    }
+  },
+  "marketplace": {
+    "pageTitle": "Discover African Products",
+    "pageDescription": "Connect with verified exporters and discover quality products from across the African continent",
+    "title": "AfCFTA Marketplace",
+    "searchPlaceholder": "Search for 'cashew nuts' or 'kenya'...",
+    "sortBy": "Sort by: Newest",
+    "showingProducts": "Showing {{count}} products",
+    "contactSeller": "Contact Seller",
+    "verifiedSeller": "Verified Seller",
+    "exporterId": "Exporter ID:",
+    "perUnit": "/ unit",
+    "sortByOptions": {
+        "newest": "Newest",
+        "nameAsc": "Name A-Z",
+        "nameDesc": "Name Z-A",
+        "priceAsc": "Price: Low to High",
+        "priceDesc": "Price: High to Low"
+    },
+    "categories": {
+        "all": "All Categories",
+        "agriculture": "Agriculture",
+        "textiles": "Textiles",
+        "minerals": "Minerals",
+        "handicrafts": "Handicrafts",
+        "cosmetics": "Cosmetics"
+    }
+  },
+  "tradeFinance": {
+    "pageTitle": "Request Finance Solutions",
+    "pageDescription": "Unlock capital, manage cash flow, and fund international trade with our comprehensive suite of finance solutions.",
+    "totalFunded": "Total Funded",
+    "activeClients": "Active Clients",
+    "avgApproval": "Avg Approval",
+    "successRate": "Success Rate",
+    "startApplication": "Start Application",
+    "compareOptions": "Compare Options",
+    "chooseOptionTitle": "Choose Your Finance Option",
+    "chooseOptionDescription": "Select the finance option that best suits your business needs and get approved in 24-48 hours",
+    "comparisonTitle": "Finance Options Comparison",
+    "comparisonDescription": "Compare our range of trade finance solutions to find the option that best fits your business needs",
+    "tableView": "Table View",
+    "cardView": "Card View",
+    "needHelp": "Need Help Choosing?",
+    "needHelpDescription": "Our finance specialists can help you determine which option is best suited for your business needs.",
+    "scheduleConsultation": "Schedule Consultation",
+    "askAssistant": "Ask Ava Assistant",
+    "connectWalletTitle": "Blockchain Wallet Status",
+    "connectWalletDescription": "Connect MetaMask to deploy smart contracts and secure transactions",
+    "connectWalletButton": "Connect Wallet",
+    "applyFor": "Apply for {{option}}",
+    "uploadDocuments": "Upload Supporting Documents",
+    "uploadPrompt": "Drag 'n' drop or click to upload",
+    "companyName": "Company Name",
+    "requestedAmount": "Requested Finance Amount (USD)",
+    "submitApplication": "Submit Application",
+    "applicationSubmitted": "Application Submitted!",
+    "applicationSuccessMessage": "Your application for {{option}} has been received. Our team will review it and get back to you within 2-3 business days.",
+    "backToTradeFinance": "Back to Request Finance",
+    "options": {
+      "factoring": { "title": "Factoring", "description": "Convert your accounts receivable into immediate cash flow" },
+      "exportFinance": { "title": "Export Finance", "description": "Fund your international exports and secure payments" },
+      "supplyChainFinance": { "title": "Supply Chain Finance", "description": "Optimize working capital throughout the supply chain" },
+      "importFinance": { "title": "Import Finance", "description": "Secure funding for international goods purchases" },
+      "nonInterestFinance": { "title": "Non-Interest Finance", "description": "Ethical financing solutions with no interest charges" },
+      "startupTradeFinance": { "title": "Startup Trade Finance", "description": "Specialized financing for early-stage trading businesses" }
+    },
+    "comparison": {
+      "type": "Type", "processTime": "Process Time", "maxAmount": "Max Amount", "interestRate": "Interest Rate", "term": "Term",
+      "bestFor": {
+        "factoring": "Businesses with unpaid invoices needing immediate cash",
+        "exportFinance": "Exporters shipping goods internationally",
+        "supplyChainFinance": "Businesses with complex supply chains",
+        "importFinance": "Importers purchasing goods from overseas",
+        "nonInterestFinance": "Businesses seeking Sharia-compliant financing",
+        "startupTradeFinance": "Early-stage companies with limited trading history"
+      },
+      "data": {
+        "factoring": { "processTime": "24-72 Hours", "interestRate": "1-3% per invoice", "term": "Up to 120 days" },
+        "exportFinance": { "processTime": "5-10 Business Days", "interestRate": "Prime + 2-5%", "term": "Up to 1 year" },
+        "supplyChainFinance": { "processTime": "Varies by Supplier", "interestRate": "Based on buyer's credit", "term": "Up to 180 days" },
+        "importFinance": { "processTime": "7-14 Business Days", "interestRate": "Prime + 3-6%", "term": "Up to 180 days" },
+        "nonInterestFinance": { "processTime": "3-7 Business Days", "interestRate": "Profit-sharing model", "term": "Varies" },
+        "startupTradeFinance": { "processTime": "10-15 Business Days", "interestRate": "Varies", "term": "Transaction-based" }
+      },
+      "documentation": {
+        "low": "Low", "medium": "Medium", "high": "High", "lowMedium": "Low-Medium"
+      }
+    }
+  },
+  "training": {
+    "title": "Import/Export Training",
+    "description": "Interactive courses to build your trade skills",
+    "viewAll": "View All Courses",
+    "progress": "Progress",
+    "hours": "{{count}} Hours",
+    "certificate": "Certificate",
+    "levels": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    },
+    "courses": {
+      "exportMastery": {
+        "title": "Export Documentation Mastery",
+        "description": "Learn how to prepare and organize all required export documents efficiently."
+      },
+      "customsRegs": {
+        "title": "Customs Regs & Compliance",
+        "description": "Navigate customs requirements in various African markets with ease."
+      },
+      "tradeFinance": {
+        "title": "Trade Finance Fundamentals",
+        "description": "Master the financial instruments that underpin international trade."
+      }
+    }
+  },
+  "wallet": {
+    "title": "Digital Wallet Hub",
+    "pageTitle": "Your Multi-Currency Wallet",
+    "pageDescription": "Manage fiat and crypto with integrated stablecoin and WalletConnect support",
+    "totalBalance": "Total Balance",
+    "inEscrow": "In Escrow",
+    "monthlyProfit": "Monthly Profit / Loss",
+    "activeTrades": "{{count}} active trade",
+    "deposit": "Deposit",
+    "send": "Send",
+    "swap": "Swap",
+    "bridge": "Bridge",
+    "overview": "Overview",
+    "transactions": "Transactions",
+    "exchange": "Exchange",
+    "wallets": "Wallets",
+    "settings": "Settings",
+    "assetBreakdown": "Asset Breakdown",
+    "recentActivity": "Recent Activity",
+    "manageWallets": "Manage Wallets",
+    "manageWalletsDescription": "Connect and manage your external wallets",
+    "notConnected": "Not Connected",
+    "disconnect": "Disconnect",
+    "connect": "Connect",
+    "cryptoExchange": "Cryptocurrency Exchange",
+    "cryptoExchangeDescription": "Trade between various cryptocurrencies and stablecoins",
+    "from": "From",
+    "to": "To",
+    "selectCurrencyToSell": "Select currency to sell",
+    "selectCurrencyToBuy": "Select currency to buy",
+    "amountToSell": "Amount to sell",
+    "amountToReceive": "Amount to receive",
+    "available": "Available: {{amount}} {{currency}}",
+    "estimated": "Estimated: ~{{amount}} {{currency}}",
+    "connectWallet": "Connect a Wallet",
+    "depositFunds": "Deposit Funds",
+    "depositDescription": "This is a placeholder for a full deposit funds flow, which would include options like bank transfer, card payment, or crypto deposit.",
+    "sendPayment": "Send Payment",
+    "recipientAddress": "Recipient Address",
+    "amount": "Amount",
+    "assets": {
+      "tether": "Tether",
+      "usdCoin": "USD Coin",
+      "gtc": "Global Trade Coin"
+    },
+    "activities": {
+      "types": {
+        "deposit": "Deposit",
+        "sent": "Sent",
+        "exchange": "Exchange"
+      },
+      "sources": {
+        "bank": "from Bank Account",
+        "gtcToUsdt": "GTC to USDT"
+      }
+    },
+    "escrow": {
+      "title": "Escrow Agreements",
+      "createButton": "Create Escrow",
+      "createModalTitle": "Create New Escrow Agreement",
+      "createModalDescription": "Select a pending order to create a secure escrow agreement. Funds will be held until the goods are delivered and approved.",
+      "selectOrder": "Select Pending Order",
+      "orderId": "Order ID",
+      "parties": "Parties",
+      "noAgreements": "No escrow agreements found.",
+      "releaseButton": "Release Funds",
+      "disputeButton": "Raise Dispute",
+      "releaseModalTitle": "Confirm Fund Release",
+      "releaseModalConfirmation": "Are you sure you want to release ${{{amount}}} to {{exporter}}? This action is irreversible.",
+      "disputeModalTitle": "Raise Dispute for Escrow",
+      "disputeModalDescription": "Please describe the issue with order {{orderId}}. This will temporarily freeze the funds.",
+      "disputeReasonPlaceholder": "e.g., Goods not as described, shipment not received...",
+      "statuses": {
+        "AwaitingFunds": "Awaiting Funds",
+        "Funded": "Funded",
+        "Released": "Released",
+        "Disputed": "Disputed",
+        "Cancelled": "Cancelled"
+      }
+    },
+    "papss": {
+        "title": "PAPSS",
+        "papssDescription": "Connect with the Pan-African Payment and Settlement System for fast, low-cost cross-border payments in local currencies.",
+        "linkAccount": "Link PAPSS Account",
+        "participantId": "PAPSS Participant ID",
+        "accountNumber": "Local Currency Account Number",
+        "linkButton": "Link Account",
+        "linkedAccount": "Linked PAPSS Account",
+        "linked": "Linked",
+        "unlinkButton": "Unlink Account",
+        "makePayment": "Make PAPSS Payment",
+        "recipientId": "Recipient Participant ID",
+        "sendButton": "Send Payment via PAPSS",
+        "linkSuccessTitle": "PAPSS Account Linked",
+        "linkSuccessDescription": "Your PAPSS account with ID {{id}} has been linked successfully.",
+        "paymentSuccessTitle": "PAPSS Payment Sent",
+        "paymentSuccessDescription": "${{amount}} sent successfully to {{recipientId}} via PAPSS."
+    }
+  },
+  "productManagement": {
+    "title": "Product Management",
+    "description": "Add, edit, and manage your product listings for the marketplace.",
+    "addNew": "Add New Product",
+    "searchPlaceholder": "Search my products...",
+    "product": "Product",
+    "price": "Price",
+    "stock": "Stock",
+    "noProductsTitle": "No Products Found",
+    "noProductsDescription": "You haven't added any products yet. Click 'Add New Product' to get started.",
+    "modal": {
+      "editTitle": "Edit Product",
+      "addTitle": "Add New Product",
+      "productName": "Product Name",
+      "description": "Description",
+      "imageUrl": "Image URL",
+      "status": {
+        "active": "Active",
+        "draft": "Draft"
+      },
+      "aiGeneratorTitle": "AI Content Generator",
+      "aiGeneratorDescription": "Don't have content? Describe your product and let AI create it for you.",
+      "aiPromptPlaceholder": "e.g., sun-dried mangoes from Burkina Faso",
+      "generate": "Generate"
+    },
+    "toast": {
+      "saveSuccessTitle": "Product Saved",
+      "saveSuccessDescription": "Product '{{name}}' has been saved successfully.",
+      "deleteSuccessTitle": "Product Deleted",
+      "deleteSuccessDescription": "Product '{{name}}' has been deleted."
+    }
+  },
+  "orderManagement": {
+    "title": "Order Management",
+    "description": "View, track, and manage all incoming orders.",
+    "searchPlaceholder": "Search by Order ID or Customer...",
+    "orderId": "Order ID",
+    "customer": "Customer",
+    "product": "Product",
+    "date": "Date",
+    "amount": "Amount",
+    "noOrdersTitle": "No Orders Found",
+    "noOrdersDescription": "You do not have any orders assigned to you at the moment.",
+    "markAs": "Mark as {{status}}",
+    "statuses": {
+      "Pending": "Pending",
+      "Processing": "Processing",
+      "Shipped": "Shipped",
+      "Delivered": "Delivered"
+    },
+    "tableView": "Table View",
+    "boardView": "Board View",
+    "noOrdersInStatus": "No orders in this status.",
+    "toast": {
+      "statusChangeTitle": "Order Status Updated",
+      "statusChangeDescription": "Order {{id}} has been moved to '{{status}}'."
+    }
+  },
+  "productDiscovery": {
+    "title": "AI Product Discovery",
+    "pageTitle": "Find Your Next Best-Seller",
+    "pageDescription": "Describe what you're looking for, and our AI will search the marketplace to find the perfect products for your business.",
+    "searchPlaceholder": "e.g., 'high quality, organic cashew nuts from Ghana'",
+    "loading": "AI is searching for matching products...",
+    "showingResults": "| Found {{count}} relevant results",
+    "noResultsTitle": "No Matching Products Found",
+    "noResultsDescription": "Our AI couldn't find a direct match. Try rephrasing your search or browse the marketplace directly."
+  },
+  "supplierManagement": {
+    "title": "Supplier Management",
+    "description": "Manage your relationships with preferred suppliers.",
+    "searchPlaceholder": "Search by supplier name or location...",
+    "supplier": "Supplier",
+    "location": "Location",
+    "rating": "Rating",
+    "products": "Products",
+    "viewProducts": "View Products",
+    "viewContracts": "View Contracts",
+    "markPreferred": "Mark as Preferred",
+    "setActive": "Set to Active",
+    "blockSupplier": "Block Supplier",
+    "statuses": {
+        "Preferred": "Preferred",
+        "Active": "Active",
+        "Blocked": "Blocked"
+    }
+  },
+  "orderPlacement": {
+    "title": "Place a New Order",
+    "description": "Select a product and specify the quantity to create a new trade order.",
+    "selectProduct": "Select Product",
+    "chooseProduct": "Choose a product...",
+    "quantity": "Quantity",
+    "estimatedTotal": "Estimated Total",
+    "placeOrder": "Place Order",
+    "successTitle": "Order Placed Successfully!",
+    "successDescription": "Your order has been submitted. You can track its status in the Order Management section.",
+    "placeAnother": "Place Another Order"
+  },
+  "qualityControl": {
+    "title": "Quality Control & Inspection",
+    "description": "Monitor the quality status of your orders and request third-party inspections.",
+    "orderId": "Order ID",
+    "product": "Product",
+    "orderDate": "Order Date",
+    "qualityStatus": "Quality Status",
+    "requestInspection": "Request Inspection",
+    "statuses": {
+      "notinspected": "Not Inspected",
+      "pending": "Pending",
+      "passed": "Passed",
+      "failed": "Failed"
+    }
+  },
+  "requestInspection": {
+    "title": "Request Quality Inspection",
+    "description": "Submit a request for a third-party inspection for one of your orders.",
+    "orderId": "Order ID",
+    "orderIdPlaceholder": "Enter the Order ID (e.g., TRD-2024-002)",
+    "additionalNotes": "Additional Notes (Optional)",
+    "notesPlaceholder": "e.g., 'Please focus on moisture content for the cashew nuts.'",
+    "submitRequest": "Submit Inspection Request",
+    "successTitle": "Inspection Requested",
+    "successDescription": "Your request for inspection of order {{orderId}} has been submitted. You will be notified once an inspector is assigned.",
+    "requestAnother": "Request Another Inspection",
+    "error": "Please enter a valid, uninspected Order ID."
+  },
+  "contractManagement": {
+    "title": "Contract Management",
+    "description": "Access and review all your trade contracts.",
+    "contractId": "Contract ID",
+    "supplier": "Supplier",
+    "document": "Document",
+    "viewDocument": "View Document"
+  },
+  "shipmentManagement": {
+    "title": "Shipment Management",
+    "description": "Create, track, and manage all logistics shipments.",
+    "createShipment": "Create New Shipment",
+    "searchPlaceholder": "Search by Shipment ID, Order ID, or Tracking #",
+    "shipmentOrderId": "Shipment / Order ID",
+    "route": "Route",
+    "carrier": "Carrier",
+    "eta": "Estimated Delivery",
+    "noShipmentsTitle": "No Shipments",
+    "noShipmentsDescription": "There are no active shipments. Create one to get started.",
+    "modal": {
+        "addTitle": "Create New Shipment",
+        "editTitle": "Edit Shipment",
+        "orderId": "Order ID",
+        "selectOrder": "Select an order to ship...",
+        "origin": "Origin",
+        "originPlaceholder": "e.g., Accra, Ghana",
+        "destination": "Destination",
+        "destinationPlaceholder": "e.g., Lagos, Nigeria",
+        "carrier": "Carrier",
+        "carrierPlaceholder": "e.g., Maersk",
+        "estimatedDelivery": "Estimated Delivery Date",
+        "saveShipment": "Save Shipment"
+    }
+  },
+  "routePlanning": {
+    "title": "Route Planning",
+    "description": "Assign available drivers and vehicles to pending shipments.",
+    "awaitingRoute": "Awaiting Route Assignment",
+    "activeRoutes": "Active Routes",
+    "noAwaiting": "No shipments are awaiting a route.",
+    "noAwaitingAfterAI": "All pending shipments have been assigned by AI.",
+    "assignRoute": "Assign Route",
+    "optimizeWithAI": "Optimize with AI",
+    "optimizing": "Optimizing...",
+    "aiSuggestedPlan": "AI Suggested Plan",
+    "aiPlanDescription": "AI has generated an optimal plan for pending shipments. Review and confirm below.",
+    "confirmPlan": "Confirm Plan",
+    "discard": "Discard",
+    "noSuggestions": "AI could not generate a plan. Please assign manually.",
+    "modal": {
+      "title": "Assign Route for {{shipmentId}}",
+      "route": "Route:",
+      "selectVehicle": "Select Vehicle",
+      "chooseVehicle": "Choose an available vehicle...",
+      "selectDriver": "Select Driver",
+      "chooseDriver": "Choose an available driver..."
+    }
+  },
+  "fleetManagement": {
+    "title": "Fleet Management",
+    "description": "Manage your vehicles and drivers.",
+    "vehicles": "Vehicles ({{count}})",
+    "drivers": "Drivers ({{count}})",
+    "addVehicle": "Add Vehicle",
+    "addDriver": "Add Driver",
+    "tableHeaders": {
+        "vehicleName": "Vehicle Name",
+        "type": "Type",
+        "driverName": "Driver Name",
+        "license": "License #"
+    },
+    "modal": {
+        "editVehicle": "Edit Vehicle",
+        "addVehicle": "Add New Vehicle",
+        "editDriver": "Edit Driver",
+        "addDriver": "Add New Driver",
+        "saveVehicle": "Save Vehicle",
+        "saveDriver": "Save Driver",
+        "placeholders": {
+            "vehicleName": "e.g., Freight Truck 1",
+            "driverName": "e.g., Musa Traore",
+            "license": "e.g., GH-12345"
+        }
+    }
+  },
+  "logisticsDocumentation": {
+    "title": "Logistics Documentation",
+    "description": "Upload and manage all shipping-related documents.",
+    "addDocument": "Add New Document",
+    "docId": "Doc ID",
+    "type": "Type",
+    "shipmentId": "Shipment ID",
+    "modal": {
+        "title": "Upload Document",
+        "docTypes": {
+            "bol": "Bill of Lading",
+            "ci": "Commercial Invoice",
+            "pl": "Packing List",
+            "coo": "Certificate of Origin"
+        },
+        "selectShipment": "Select a shipment...",
+        "uploadFile": "Upload File",
+        "uploadPrompt": "Drag 'n' drop or click to upload"
+    }
+  },
+  "communication": {
+    "title": "Shipment Communication",
+    "updatesFor": "Updates for {{shipmentId}}",
+    "toParties": "To: Buyer, Exporter",
+    "placeholder": "Send an update to all parties...",
+    "noSelection": "Select a shipment to view communications."
+  },
+  "pricingAndQuotes": {
+    "title": "Pricing & Quotes",
+    "description": "Create and manage shipping quotes for clients.",
+    "createQuote": "Create New Quote",
+    "quoteId": "Quote ID",
+    "customer": "Customer",
+    "route": "Route",
+    "totalCost": "Total Cost",
+    "modal": {
+      "title": "Create New Quote",
+      "customerName": "Customer Name",
+      "origin": "Origin",
+      "destination": "Destination",
+      "freightCost": "Freight Cost ($)",
+      "insuranceCost": "Insurance Cost ($)",
+      "saveQuote": "Save Quote"
+    }
+  },
+  "insuranceManagement": {
+    "title": "Insurance Management",
+    "description": "File and track insurance claims for shipments.",
+    "fileClaim": "File New Claim",
+    "claimId": "Claim ID",
+    "shipmentId": "Shipment ID",
+    "modal": {
+        "title": "File New Insurance Claim",
+        "selectShipment": "Select a shipment...",
+        "reason": "Reason for claim",
+        "claimAmount": "Claim Amount ($)",
+        "submitClaim": "Submit Claim"
+    }
+  },
+  "customsClearance": {
+    "title": "Customs Clearance",
+    "description": "Manage customs filings and track clearance status.",
+    "newFiling": "New Customs Filing",
+    "filingId": "Filing ID",
+    "shipmentId": "Shipment ID",
+    "dutyAmount": "Duty Amount",
+    "modal": {
+      "title": "Create New Customs Filing",
+      "selectShipment": "Select a shipment...",
+      "declarationNumber": "Declaration Number",
+      "dutyAmount": "Duty Amount ($)",
+      "submitFiling": "Submit Filing"
+    }
+  },
+  "clientManagement": {
+    "title": "Client Management",
+    "description": "Manage your portfolio of clients.",
+    "addClient": "Add New Client",
+    "searchPlaceholder": "Search by client name or location...",
+    "name": "Name",
+    "type": "Type",
+    "location": "Location",
+    "joinDate": "Join Date",
+    "noClientsTitle": "No Clients Found",
+    "noClientsDescription": "You haven't added any clients yet.",
+    "modal": {
+        "editTitle": "Edit Client",
+        "addTitle": "Add New Client",
+        "clientName": "Client Name",
+        "clientType": "Client Type",
+        "saveClient": "Save Client",
+        "types": {
+            "exporter": "Exporter",
+            "buyer": "Buyer",
+            "farmer": "Farmer"
+        }
+    }
+  },
+  "commissionTracking": {
+    "title": "Commission Tracking",
+    "description": "View and track your earned commissions.",
+    "totalEarned": "Total Earned",
+    "totalPaid": "Total Paid",
+    "pendingPayout": "Pending Payout",
+    "paid": "Paid",
+    "unpaid": "Unpaid",
+    "orderId": "Order ID",
+    "clientName": "Client Name",
+    "amount": "Amount",
+    "date": "Date"
+  },
+  "localSupport": {
+    "title": "Local Support Tickets",
+    "description": "Provide support and resolve issues for your clients.",
+    "createTicket": "Create New Ticket",
+    "myTickets": "My Tickets ({{count}})",
+    "ticketId": "Ticket ID",
+    "client": "Client",
+    "issue": "Issue",
+    "date": "Date",
+    "noTicketsTitle": "No Support Tickets",
+    "noTicketsDescription": "There are no open support tickets assigned to you.",
+    "modal": {
+        "title": "Create Support Ticket",
+        "selectClient": "Select Client",
+        "chooseClient": "Choose a client...",
+        "describeIssue": "Describe the Issue",
+        "issuePlaceholder": "e.g., Client is having trouble verifying their account..."
+    }
+  },
+  "marketDevelopment": {
+    "title": "Market Development Opportunities",
+    "description": "Use AI to discover new market trends, suppliers, and trade opportunities.",
+    "searchPlaceholder": "e.g., 'new cashew suppliers in Ghana' or 'demand for shea butter in Europe'",
+    "getOpportunities": "Get Opportunities",
+    "generating": "Generating...",
+    "opportunitiesTitle": "Generated Opportunities",
+    "loading": "AI is analyzing market data...",
+    "noOpportunities": "No opportunities generated. Try a different query.",
+    "highPotential": "High Potential"
+  },
+  "basicAnalytics": {
+    "title": "Basic Analytics",
+    "description": "View high-level analytics for your agent activities.",
+    "regionalSignups": "Regional Signups (Last 30 Days)",
+    "activityBreakdown": "Client Activity Breakdown",
+    "activeClients": "Active Clients",
+    "activeClientsDesc": "{{percent}}% of your clients are active.",
+    "topPerforming": "Top Performing Client",
+    "placeholder": "Chart data would be displayed here."
+  },
+  "userOnboarding": {
+    "title": "Onboard New User",
+    "description": "Guide new Exporters and Buyers through the initial setup and KYC process.",
+    "step1": "User Details",
+    "step2": "KYC Documents",
+    "step3": "Review",
+    "formTitle": "Enter User Details",
+    "nameLabel": "Full Name / Company Name",
+    "emailLabel": "Email Address",
+    "roleLabel": "User Role",
+    "kycTitle": "Upload KYC Documents",
+    "kycDocs": {
+        "bizReg": "Business Registration",
+        "idProof": "Proof of ID (Director)",
+        "addrProof": "Proof of Address",
+        "taxCert": "Tax Clearance Certificate"
+    },
+    "docsUploaded": "{{name}} (Uploaded)",
+    "reviewTitle": "Review & Submit",
+    "submitVerification": "Submit for Verification",
+    "successTitle": "Onboarding Initiated",
+    "successDescription": "An invitation and setup instructions have been sent to {{name}}. They will now appear in your client list.",
+    "onboardAnother": "Onboard Another User"
+  },
+  "userManagement": {
+    "title": "User Management",
+    "description": "View, edit, and manage all users on the platform.",
+    "searchPlaceholder": "Search by name, email, or role...",
+    "tableHeaders": {
+        "user": "User",
+        "role": "Role"
+    },
+    "suspend": "Suspend",
+    "deleteConfirm": "Are you sure you want to delete this user?",
+    "noUsersTitle": "No Users Found",
+    "noUsersDescription": "The search did not return any users.",
+    "modal": {
+        "title": "Edit User Role",
+        "editingUser": "Editing user:",
+        "saveRole": "Save Role"
+    }
+  },
+  "roleManagement": {
+    "title": "Role & Permission Management",
+    "description": "Configure permissions for each user role.",
+    "permission": "Permission"
+  },
+  "systemConfiguration": {
+    "title": "System Configuration",
+    "description": "Manage global settings for the platform.",
+    "userSettings": "User & Registration Settings",
+    "enableRegistrations": "Enable New User Registrations",
+    "enableRegistrationsDesc": "Allow new users to sign up for the platform.",
+    "requireVerification": "Require Email Verification",
+    "requireVerificationDesc": "New users must verify their email address before they can log in.",
+    "enforceStrongPasswords": "Enforce Strong Passwords",
+    "enforceStrongPasswordsDesc": "Require passwords to meet complexity requirements.",
+    "financialSettings": "Financial & Commission Settings",
+    "commissionRate": "Platform Commission Rate",
+    "commissionRateDesc": "The percentage taken as a fee on completed trades.",
+    "enablePapss": "Enable PAPSS Integration",
+    "enablePapssDesc": "Allow users to connect and use the Pan-African Payment and Settlement System."
+  },
+  "contentModeration": {
+    "title": "Content Moderation",
+    "description": "Review and approve or reject user-submitted content.",
+    "pendingReview": "Pending Review ({{count}})",
+    "submittedBy": "Submitted by {{name}} on {{date}}",
+    "approve": "Approve",
+    "reject": "Reject",
+    "emptyQueue": "The moderation queue is empty."
+  },
+  "disputeResolution": {
+    "title": "Dispute Resolution Center",
+    "description": "Review and mediate disputes between buyers and sellers.",
+    "disputeId": "Dispute ID",
+    "orderId": "Order ID",
+    "parties": "Parties Involved",
+    "reason": "Reason",
+    "reviewCase": "Review Case",
+    "modal": {
+        "title": "Review Dispute {{disputeId}}",
+        "partiesLabel": "Parties:",
+        "reasonLabel": "Reason for Dispute:",
+        "dateFiledLabel": "Date Filed:",
+        "currentStatusLabel": "Current Status:",
+        "markInReview": "Mark as In Review",
+        "markResolved": "Mark as Resolved",
+        "aiAnalysis": "AI Analysis",
+        "aiDescription": "Get an AI-powered summary and suggested resolution for this dispute.",
+        "analyzeButton": "Analyze with AI",
+        "summary": "Summary",
+        "keyPoints": "Key Points",
+        "suggestedResolution": "Suggested Resolution"
+    }
+  },
+  "financialOversight": {
+    "title": "Financial Oversight",
+    "description": "Monitor platform revenue, payouts, and transaction volumes.",
+    "totalVolume": "Total Trade Volume (30d)",
+    "platformRevenue": "Platform Revenue (30d)",
+    "pendingPayouts": "Pending Payouts",
+    "recentTransactions": "Recent Platform Transactions",
+    "transactionId": "Transaction ID",
+    "type": "Type",
+    "amount": "Amount"
+  },
+  "analyticsAccess": {
+    "title": "Advanced Analytics",
+    "description": "Access detailed analytics dashboards and generate reports.",
+    "userGrowth": "User Growth Trends",
+    "tradeVolume": "Trade Volume by Region",
+    "placeholder": "Chart data would be displayed here."
+  },
+  "securityManagement": {
+    "title": "Security Management",
+    "description": "Monitor security logs and manage platform access controls.",
+    "auditLog": "Security Audit Log",
+    "event": "Event",
+    "user": "User",
+    "ipAddress": "IP Address",
+    "time": "Time",
+    "statuses": {
+        "success": "Success",
+        "failed": "Failed"
+    }
+  },
+  "complianceMonitoring": {
+    "title": "Compliance Monitoring",
+    "description": "Ensure the platform adheres to regulatory standards.",
+    "complianceStatus": "Compliance Status",
+    "lastChecked": "Last checked: {{date}}",
+    "recheck": "Re-check",
+    "items": {
+        "aml": "AML (Anti-Money Laundering)",
+        "kyc": "KYC (Know Your Customer)",
+        "gdpr": "GDPR Data Protection",
+        "afcfta": "AfCFTA Trade Regulations"
+    }
+  },
+  "systemMaintenance": {
+    "title": "System Maintenance",
+    "description": "Manage system updates and maintenance mode.",
+    "maintenanceMode": "Maintenance Mode",
+    "enableMaintenance": "Enable Maintenance Mode",
+    "enableMaintenanceDesc": "Takes the platform offline for all non-admin users.",
+    "maintenanceMessage": "Maintenance Message",
+    "maintenanceMessageDesc": "The message displayed to users when maintenance mode is active.",
+    "defaultMessage": "The platform is currently undergoing scheduled maintenance. We apologize for any inconvenience and will be back online shortly.",
+    "saveMessage": "Save Message"
+  }
+}
